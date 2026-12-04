@@ -1,0 +1,7 @@
+grouping,nominal,gaussian,conformal
+tropical,nominal_90pct,0.7991,0.8948
+tropical,nominal_95pct,0.8571,0.9513
+lodo16,nominal_90pct,0.5821,0.8993
+lodo16,nominal_95pct,0.6629,0.9453
+loso31,nominal_90pct,0.597,0.9017
+loso31,nominal_95pct,0.6878,0.9502

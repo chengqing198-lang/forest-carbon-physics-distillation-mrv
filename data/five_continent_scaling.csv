@@ -1,0 +1,16 @@
+population,archive,cells,learner,plots,rmse
+tropical,structure archive,0,ensemble,0,135.394
+tropical,structure archive,24800,ensemble,0,181.217
+tropical,structure archive,70147,ensemble,0,133.417
+tropical,temperate control,101818,ensemble,0,137.112
+tropical,structure archive,120049,ensemble,0,119.861
+tropical,structure archive,239189,ensemble,0,118.551
+tropical,structure archive,239189,ensemble,1,131.308
+tropical,structure archive,239189,ensemble,2,116.032
+tropical,structure archive,239189,ensemble,4,107.665
+tropical,structure archive,239189,ensemble,6,104.159
+tropical,structure archive,239189,ensemble,8,102.062
+lodo16,structure archive,239189,ensemble,0,122.11064340147247
+lodo16,structure archive,239189,residual network,0,121.23239599386127
+loso31,structure archive,239189,ensemble,0,116.46792618385943
+loso31,structure archive,239189,residual network,0,114.87662367707419

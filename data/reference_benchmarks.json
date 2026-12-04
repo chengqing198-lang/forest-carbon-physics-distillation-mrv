@@ -1,0 +1,183 @@
+{
+  "expected": {
+    "cells": [
+      239189,
+      0
+    ],
+    "tropical_zero": [
+      118.55,
+      0.00501
+    ],
+    "tropical_four": [
+      107.66,
+      0.00501
+    ],
+    "lodo16_ensemble": [
+      122.11,
+      0.00501
+    ],
+    "loso31_ensemble": [
+      116.47,
+      0.00501
+    ],
+    "loso31_residual": [
+      114.88,
+      0.00501
+    ],
+    "strip_premium_120049": [
+      164.39,
+      0.00501
+    ],
+    "strip_premium_239189": [
+      192.42,
+      0.00501
+    ],
+    "frontier": [
+      37,
+      0
+    ],
+    "designs": [
+      216,
+      0
+    ],
+    "technologies": [
+      14,
+      0
+    ],
+    "field_cost_multiple": [
+      42.15,
+      0.00501
+    ],
+    "stereo_cost_multiple": [
+      10.19,
+      0.00501
+    ],
+    "als_cost_multiple": [
+      5.63,
+      0.00501
+    ],
+    "field_dominated_pct": [
+      99.75,
+      0.00501
+    ],
+    "stereo_dominated_pct": [
+      93.25,
+      0.00501
+    ],
+    "als_dominated_pct": [
+      87.2,
+      0.00501
+    ],
+    "intervals": [
+      720094,
+      0
+    ],
+    "closure_mae": [
+      5.37e-15,
+      5e-18
+    ],
+    "rmse_year_1": [
+      4.35,
+      0.00501
+    ],
+    "rmse_year_2": [
+      2.94,
+      0.00501
+    ],
+    "rmse_year_3": [
+      2.31,
+      0.00501
+    ],
+    "rmse_year_5": [
+      1.73,
+      0.00501
+    ],
+    "rmse_year_8": [
+      1.26,
+      0.00501
+    ],
+    "rmse_year_10": [
+      1.07,
+      0.00501
+    ],
+    "rmse_year_15": [
+      0.97,
+      0.00501
+    ],
+    "pole_floor": [
+      0.559,
+      0.0005
+    ],
+    "repeat_plots": [
+      418,
+      0
+    ],
+    "trajectory_plots": [
+      715,
+      0
+    ],
+    "projects": [
+      52,
+      0
+    ],
+    "retained_TREES": [
+      77.96,
+      0.00501
+    ],
+    "retained_VM0047": [
+      59.38,
+      0.00501
+    ],
+    "positive_Mt": [
+      90.91,
+      0.00501
+    ],
+    "campaign_MUSD": [
+      2.69,
+      0.00501
+    ],
+    "cost_share_pct": [
+      0.099,
+      0.0005
+    ],
+    "avoided_ha": [
+      152969,
+      0.5
+    ],
+    "TRC_median": [
+      1.097,
+      0.0005
+    ],
+    "TRC_records": [
+      186,
+      0
+    ],
+    "MRV_median": [
+      0.697,
+      0.0005
+    ],
+    "MRV_records": [
+      137,
+      0
+    ]
+  },
+  "sha256": {
+    "conformal_coverage.csv": "316a6b34ff882e0db0cab4bab1177032b1f3fc1c2338a3a8116bad977c074ae4",
+    "cost_observations.csv": "1f5a9818708dbf80b93d60be0fd73b01589e7179c3fedc7419b7bc65250f4858",
+    "five_continent_scaling.csv": "b84c512a1777eccafae09909710c9de39e21632d40a7f8d90474f0905daf3be1",
+    "global_demography_biome_closure.csv": "192515bb88a996a0e93d353e599f6c8251d2a749384dead42847515363488641",
+    "holdout_predictions.csv": "5dfc71736c278896c7f8a444a2c3241fa1bc31fab3af2ca68c26980b2c9ea7cc",
+    "laselva_horizon_metrics.csv": "8c7e9f09f569899d5e045228baafc3dc82400cfad94ca73f91d91f578c9e9474",
+    "laselva_plot_years.csv": "04480e2ddc8f7703cf44a866705790915e30b3f56aed4075b3f53790e7a25896",
+    "laselva_repeat_precision.csv": "6c829e3d30130ff4532f6b4d575215073c1fa831382a01c8400e0d2d6feb73cc",
+    "mrv_14tech_216designs_matrix.csv": "cf570ece2cfdeb7cc58e7350c48643952d2080acd253155398c3b2b176bd2fcd",
+    "pareto_dominance_bootstrap.csv": "8a7c23f320d41fa3be2ee78a73271ad7e54b231872e83db6c984ba0970559bbd",
+    "plantation_8yr_trajectories.csv": "3519d3b58479cb6f6eb4581e736d62301de3916af43d8cbf7c66172079a58f75",
+    "redd52_project_summary.csv": "ebfd9499680b37f7db61ca9950ab74775ed35f9ef9391a176cc7e94f2ab2c2ab",
+    "redd52_regime_portfolio_summary.csv": "cf403a73717965f58cbeaed2948a5f27fa236b8155b26c5aba7301dc1e261755",
+    "strip_predictions.csv": "abea575e2faca7c12bf14b2b14df553b25c7ae772d6b5d64cc7b513965c006a6",
+    "temporal_418_repeat_plots.csv": "cd1f3b8695558175359b53b8f1801ccd1c32abfaec152a04c736ac48a099cd45",
+    "transaction_mrv_costs_summary.csv": "7574ffb5a1d613389144a4462b59d8b175f63121078dac86b4097d1b62204c16",
+    "tropical_predictions.csv": "60e03ffe7d79c6d2042587cbff313836859fe8839a69d686e07ffbcbed690687"
+  }
+}
