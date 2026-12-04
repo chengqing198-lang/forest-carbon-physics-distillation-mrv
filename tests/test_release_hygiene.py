@@ -17,21 +17,25 @@ def files():
 def test_citation():
     c=yaml.safe_load((ROOT/"CITATION.cff").read_text(encoding="utf8"))
     assert c["cff-version"]=="1.2.0" and c["type"]=="software" and c["license"]=="MIT"
-    assert c["version"]=="1.0.0" and c["date-released"]=="2026-12-04"
+    assert c["version"]=="1.0.1" and c["date-released"]=="2026-12-05"
     author,=c["authors"]
     assert (author["given-names"], author["family-names"])==("Chenchen","Wang")
     assert author["orcid"]=="https://orcid.org/0009-0005-4884-3861"
 
 
 def test_only_pdf_binaries():
-    pdfs=[]
+    pdfs, pngs = [], []
     for p in files():
         if p.suffix==".pdf":
             assert p.parent==ROOT/"figures"
             pdfs.append(p)
+        elif p.suffix==".png":
+            assert p==ROOT/"figures/Figure_6_MRV_Technology_Cost_Certainty_Pareto.png"
+            assert p.read_bytes().startswith(b"\x89PNG\r\n\x1a\n") and p.stat().st_size < 1_000_000
+            pngs.append(p)
         else:
             assert "\x00" not in p.read_text(encoding="utf8")
-    assert len(pdfs)==9
+    assert len(pdfs)==9 and len(pngs)==1
 
 
 def test_size():
