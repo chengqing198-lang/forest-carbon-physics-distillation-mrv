@@ -2,6 +2,12 @@
 
 This package reproduces Chenchen Wang’s forest carbon monitoring benchmarks. Lidar teaches a model of canopy structure. A small field sample estimates the local relationship between that structure and dry biomass. The analysis compares the cost of improving a landscape inventory with the value of measuring a change in stock or crediting avoided forest loss.
 
+- **Preprint (Zenodo Concept DOI)**: [10.5281/zenodo.24837438](https://doi.org/10.5281/zenodo.24837438)
+- **Software archive (Zenodo Concept DOI)**: [10.5281/zenodo.24837554](https://doi.org/10.5281/zenodo.24837554)
+
+![Monitoring cost, landscape carbon certainty and standing-stock retention at 1,000 ha](figures/Figure_6_MRV_Technology_Cost_Certainty_Pareto.png)
+*Figure 6. Monitoring cost, landscape certainty and standing-stock retention across 14 monitoring technology families (216 designs, 37 Pareto-optimal knots) at 1,000 ha, with the observed lifetime MRV cost interquartile range (USD 0.83–33.75 ha⁻¹, median USD 12.07 ha⁻¹).*
+
 ## Reproduce the results
 
 Use Python 3.11 or later. From the repository root, run:
@@ -38,7 +44,7 @@ The REDD+ replay starts with project-level synthetic and observed forest loss. I
 |---|---|
 | `src/` | Allometry, local calibration, design-based variance, geographic conformal intervals, uncertainty deductions, Pareto analysis and empirical estimators |
 | `data/` | Derived predictions, plot-year observations, project summaries, cost observations, performance tables and numerical references |
-| `figures/` | Graphical abstract and eight numbered vector PDFs |
+| `figures/` | Graphical abstract, eight numbered vector PDFs, and the Figure 6 README cover PNG |
 | `scripts/` | Offline numerical verifier |
 | `tests/` | Estimator, benchmark and release-content tests |
 
