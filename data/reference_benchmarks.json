@@ -159,6 +159,262 @@
     "MRV_records": [
       137,
       0
+    ],
+    "Deep_Physics_5Seed_Ensemble_10m_R2": [
+      0.509,
+      0.0005
+    ],
+    "Deep_Physics_5Seed_Ensemble_10m_rRMSE_pct": [
+      62.3,
+      0.05
+    ],
+    "Deep_Physics_5Seed_Ensemble_250m_R2": [
+      0.805,
+      0.0005
+    ],
+    "Deep_Physics_5Seed_Ensemble_250m_rRMSE_pct": [
+      46.6,
+      0.05
+    ],
+    "Deep_Physics_CoverGated_10m_R2": [
+      0.514,
+      0.0005
+    ],
+    "Deep_Physics_CoverGated_10m_rRMSE_pct": [
+      63.1,
+      0.05
+    ],
+    "Deep_Physics_CoverGated_250m_R2": [
+      0.796,
+      0.0005
+    ],
+    "Deep_Physics_CoverGated_250m_rRMSE_pct": [
+      37.9,
+      0.05
+    ],
+    "RidgeCV_10m_R2": [
+      0.477,
+      0.0005
+    ],
+    "RidgeCV_10m_rRMSE_pct": [
+      56.9,
+      0.05
+    ],
+    "RidgeCV_250m_R2": [
+      0.774,
+      0.0005
+    ],
+    "RidgeCV_250m_rRMSE_pct": [
+      41.4,
+      0.05
+    ],
+    "Tolan_10m_R2": [
+      0.432,
+      0.0005
+    ],
+    "Tolan_10m_rRMSE_pct": [
+      71.8,
+      0.05
+    ],
+    "Tolan_250m_R2": [
+      0.727,
+      0.0005
+    ],
+    "Tolan_250m_rRMSE_pct": [
+      42.7,
+      0.05
+    ],
+    "Potapov_10m_R2": [
+      0.287,
+      0.0005
+    ],
+    "Potapov_10m_rRMSE_pct": [
+      86.8,
+      0.05
+    ],
+    "Potapov_250m_R2": [
+      0.632,
+      0.0005
+    ],
+    "Potapov_250m_rRMSE_pct": [
+      66.2,
+      0.05
+    ],
+    "Lang_10m_R2": [
+      0.275,
+      0.0005
+    ],
+    "Lang_10m_rRMSE_pct": [
+      141.4,
+      0.05
+    ],
+    "Lang_250m_R2": [
+      0.574,
+      0.0005
+    ],
+    "Lang_250m_rRMSE_pct": [
+      130.2,
+      0.05
+    ],
+    "gca_landscapes": [
+      20,
+      0
+    ],
+    "gca_regions": [
+      6,
+      0
+    ],
+    "rio_draws": [
+      200,
+      0
+    ],
+    "rio_test_patches": [
+      3857,
+      0
+    ],
+    "eligible_cells": [
+      234442,
+      0
+    ],
+    "eligible_plots": [
+      756,
+      0
+    ],
+    "bavarian_measured_polygons": [
+      122,
+      0
+    ],
+    "duplicate_baseline_ids": [
+      33,
+      0
+    ],
+    "height_pairs": [
+      187972999,
+      0
+    ],
+    "PanTropical_targets": [
+      571,
+      0
+    ],
+    "LODO16_targets": [
+      680,
+      0
+    ],
+    "europe_R2_30m": [
+      0.799,
+      0.0005
+    ],
+    "europe_R2_250m": [
+      0.89,
+      0.0005
+    ],
+    "bavarian_forest_R2_30m": [
+      0.9,
+      0.0005
+    ],
+    "rio_full_rRMSE_pct": [
+      58.68,
+      0.005
+    ],
+    "rio_matched_before_pct": [
+      58.68,
+      0.005
+    ],
+    "rio_four_patch_pct": [
+      25.93,
+      0.005
+    ],
+    "min_spherical_distance_m": [
+      15008.2,
+      0.05
+    ],
+    "height_range_km": [
+      0.435,
+      0.0005
+    ],
+    "tropical_gap_100000ha": [
+      1247.76,
+      0.005
+    ],
+    "p95_10m_R2": [
+      0.416,
+      0.0005
+    ],
+    "p95_250m_R2": [
+      0.676,
+      0.0005
+    ],
+    "p95_10m_rRMSE_pct": [
+      52.6,
+      0.05
+    ],
+    "p95_250m_rRMSE_pct": [
+      35.4,
+      0.05
+    ],
+    "standalone_50ha": [
+      120.25,
+      1e-10
+    ],
+    "pooled_50ha": [
+      12.25,
+      1e-10
+    ],
+    "PanTropical_floor_before": [
+      87.73,
+      0.005
+    ],
+    "PanTropical_floor_after": [
+      55.34,
+      0.005
+    ],
+    "PanTropical_floor_change_pct": [
+      -36.9,
+      0.05
+    ],
+    "LODO16_floor_before": [
+      58.63,
+      0.005
+    ],
+    "LODO16_floor_after": [
+      49.45,
+      0.005
+    ],
+    "LODO16_floor_change_pct": [
+      -15.7,
+      0.05
+    ],
+    "trees_Physics_4_from_ha": [
+      740.74,
+      0.005
+    ],
+    "trees_Physics_4_through_ha": [
+      24000,
+      0.005
+    ],
+    "trees_Strip25_4_from_ha": [
+      592.59,
+      0.005
+    ],
+    "trees_Strip25_4_through_ha": [
+      1055.72,
+      0.005
+    ],
+    "vm0047_Physics_4_from_ha": [
+      740.74,
+      0.005
+    ],
+    "vm0047_Physics_4_through_ha": [
+      24000,
+      0.005
+    ],
+    "vm0047_Strip25_4_from_ha": [
+      592.59,
+      0.005
+    ],
+    "vm0047_Strip25_4_through_ha": [
+      1055.72,
+      0.005
     ]
   },
   "sha256": {
@@ -178,6 +434,17 @@
     "strip_predictions.csv": "abea575e2faca7c12bf14b2b14df553b25c7ae772d6b5d64cc7b513965c006a6",
     "temporal_418_repeat_plots.csv": "cd1f3b8695558175359b53b8f1801ccd1c32abfaec152a04c736ac48a099cd45",
     "transaction_mrv_costs_summary.csv": "7574ffb5a1d613389144a4462b59d8b175f63121078dac86b4097d1b62204c16",
-    "tropical_predictions.csv": "60e03ffe7d79c6d2042587cbff313836859fe8839a69d686e07ffbcbed690687"
+    "tropical_predictions.csv": "60e03ffe7d79c6d2042587cbff313836859fe8839a69d686e07ffbcbed690687",
+    "gca20_cross_scale_metrics.csv": "d8eefe5abdf2c3bae33d123836c4e46a6776f7e75e207f5d92dbf82192e94870",
+    "gca20_cross_scale_p95_metrics.csv": "62ba38ee2335671318e991e9b06075ea38c1999fd3206d996a54b410fc66e2af",
+    "gca20_across_site_summary.csv": "98274af3d72978871d27976a1385a9bb7a476cdc1958343ae22d3f9e006ccd5f",
+    "gca20_sparse_calibration.csv": "a16bfd37fe5f4c564d78ab4ab630573580543894396b18a4d78827c776a2ab61",
+    "GCA20_BENCHMARK_SUMMARY.json": "110e4a734befbf830aff08fd3683ca625b4d1f612a610e2cb3031913dbc629af",
+    "GCA20_FIREWALL_RECEIPT.json": "2ca028b327800dc5dbdccb8ed329605ec4ba2383245ba8292895ee1878c1b8fd",
+    "multiscale_aggregation_curves.csv": "2212535ba74d691c477e2d57204f75f54c752d268ee2ff3d34bf80e200d911e2",
+    "multiscale_error_decomposition.csv": "c6c1b8b307a9ccb85d69443c9cec4bdf41c0d00c6f846dcd5fc27c14ddf6b646",
+    "MULTISCALE_AGGREGATION_SUMMARY.json": "47df903c142c9037296c84daa037cc79a9e8ed2791396eec1df984766651c307",
+    "multiscale_mrv_pareto_grid.csv": "ac1c442f82478cff846b38e395fe302f49ef3182f395cf6070811c8c06f28ae7",
+    "multiscale_smallholder_pooling.csv": "5c3957151711cc8a59f7f72ed0e3a79ef5ee454cbfc9b78464e3ff0d3c3fb306"
   }
 }
