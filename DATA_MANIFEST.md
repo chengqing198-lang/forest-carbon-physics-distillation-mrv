@@ -1,0 +1,57 @@
+# Replication data manifest
+
+**v1.1.0 · 2026-12-06** · Chenchen Wang
+
+The default verifier uses 28 data inputs. `data/reference_benchmarks.json` records their SHA-256 digests after CRLF-to-LF normalization and the numerical tolerance for each reported result. All canopy heights are in metres. Biomass is in Mg of dry aboveground biomass per hectare.
+
+## GCA20 canopy transfer
+
+| File in `data/` | Contents |
+|---|---|
+| `gca20_cross_scale_metrics.csv` | 2,860 site–model–scale records for mean canopy height, covering 20 landscapes at 13 scales from 10 to 250 m. R² is squared correlation. Relative RMSE is a fraction of mean observed height. |
+| `gca20_cross_scale_p95_metrics.csv` | 840 records for 95th-percentile canopy height at six scales. |
+| `gca20_across_site_summary.csv` | 132 comparisons of landscape means and standard deviations at 30 m. Pixel counts supply the weights. Single-site correlations are undefined. |
+| `gca20_sparse_calibration.csv` | 80 site-by-calibration-size records. Before and after metrics use held-out patches. At RioJari the four-patch comparison uses 200 draws and 3,857 test patches per draw. |
+| `GCA20_BENCHMARK_SUMMARY.json` | Cohort membership, within-site and across-site results, support checks, external baseline exclusion and 95 aggregated Voronoi comparisons. |
+| `GCA20_FIREWALL_RECEIPT.json` | Training exclusions and nearest retained great-circle distances by landscape and population. The spherical radius was 6,371,008.8 m. The 15 km rule retained 234,442 of 239,189 lidar cells and 756 of 804 NEON plots. |
+
+The European transfer group comprises BavarianForest, Hoydedata, Sila and LaGomera under the atlas grouping used in the analysis. Within-landscape R², across-landscape squared correlation and 95th-percentile canopy height have separate columns or tables.
+
+### Provenance of the full 1 km Voronoi comparison
+
+Fabian Fischer’s *Code and materials for: A global atlas of 3D woody ecosystem structure* supplies the original canopy-height maps, airborne reference data, patch geometries and external baseline tables in `casestudy_globalCHM.zip`. Site directories under `casestudy_globalCHM/data/<site>/` contain the `*_voronoi1km.shp` geometry and its sidecars, plus `chms_pred_1km.csv`. The atlas and its accompanying paper provide the upstream inputs for the derived comparison. [Atlas materials](https://doi.org/10.5281/zenodo.22177606) · [Fischer et al.](https://doi.org/10.1038/s41559-026-03218-8)
+
+The study-derived `gca20_voronoi1km_metrics.csv` is a separate 9,041,556-byte file with 49,870 data rows, 931 site–patch identifiers, 20 landscapes and five resolutions (10, 20, 30, 50 and 100 m). Its exact-file SHA-256 is `62965f0134d32af7b21c13f36adec6dbce80a62748f779564055b68c646d16ee`. The release includes its summary. The full derived table and raw rasters are omitted to keep the software download small.
+
+Unprefixed metrics apply the atlas 1 m polygon crop and mask. The `center_*` fields assign 10 m pixel centres to polygons for the learned mean-height models. The 122 measured BavarianForest polygons remain in the learned-model results. Its supplied external baseline table duplicates NormanbyRiver and contains 33 patch IDs. The exclusion applies to 495 flagged rows (33 IDs × five resolutions × three external maps: Lang, Potapov and Tolan). Within-landscape cross-scale results for BavarianForest use an independent table.
+
+With a copy of the full derived CSV, run the following additional offline check. It removes the flagged external rows, averages patches within site, and then gives each site equal weight. It compares the 95 results for both supports with the archived values, allowing for the CSV’s six significant digits.
+
+```sh
+python scripts/run_benchmark_verification.py --voronoi-csv gca20_voronoi1km_metrics.csv
+```
+
+## Spatial aggregation and monitoring costs
+
+| File in `data/` | Contents |
+|---|---|
+| `multiscale_aggregation_curves.csv` | 504 records with nominal and effective support, systematic and spatial variance, modeled RMSE and independent-cell standard error. |
+| `multiscale_error_decomposition.csv` | 152 decompositions by cohort, design, target support, response units and geographic grouping. Matched four-plot comparisons use the same disjoint targets. |
+| `multiscale_mrv_pareto_grid.csv` | 5,184 rows covering 216 designs, eight areas and three plot prices. The verifier derives continuous cost–share intervals from fixed acquisition rates and area-dependent plot charges. |
+| `multiscale_smallholder_pooling.csv` | 24 four-plot budget scenarios, including individual campaigns and ten projects sharing one campaign. |
+| `MULTISCALE_AGGREGATION_SUMMARY.json` | Cohort descriptions, calibration contrasts, height and residual variogram fits, confidence checks, frontier intervals and project economics. |
+
+At 100,000 ha the false-precision ratio compares covariance-aware modeled RMSE with the standard error obtained from independent nominal cells. The matched floor comparison scores 571 disjoint tropical targets per draw or 680 disjoint NEON targets under domain holdout. The 187,972,999 height pairs measure spatial structure in observed canopy height. Biomass error curves use separate residual covariance fits.
+
+The eight new CSVs and both GCA20 receipts preserve the audited file bytes. The Pareto grid and pooling CSV use release filenames. In the public multiscale JSON, source digests use short identifiers, sensor and method labels omit internal workflow names, and publication-planning text is replaced by the limits on spatial and pooling inference. Numerical records and all 18 source digest values are preserved. The original audited summary has SHA-256 `fb095a6ab7e513b15fbd1eb6656aa0ea4af6f8a9e41e0a97a32c3a201fdb6eae`. The public copy has SHA-256 `bb8823ddfbe73f1ede424ca76d97dfe749f4485c2f16d300f98a9547d4fbdac6`.
+
+## Previously released inputs
+
+| Benchmarks | Files in `data/` |
+|---|---|
+| Model scaling, transfer and coverage | `five_continent_scaling.csv`, `holdout_predictions.csv`, `tropical_predictions.csv`, `strip_predictions.csv`, `conformal_coverage.csv` |
+| Survey design and observed expenditure | `mrv_14tech_216designs_matrix.csv`, `pareto_dominance_bootstrap.csv`, `cost_observations.csv`, `transaction_mrv_costs_summary.csv` |
+| Forest demography and time series | `global_demography_biome_closure.csv`, `temporal_418_repeat_plots.csv`, `plantation_8yr_trajectories.csv`, `laselva_plot_years.csv`, `laselva_horizon_metrics.csv`, `laselva_repeat_precision.csv` |
+| Avoided forest loss | `redd52_project_summary.csv`, `redd52_regime_portfolio_summary.csv` |
+
+The code and tests use the MIT license. Author-created tables, figures and documentation use CC BY 4.0. Source datasets retain their providers’ terms. Identifiers and access conditions for the earlier inputs are listed separately. [Data sources](DATA_SOURCES.md) · [License](LICENSE)

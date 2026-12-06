@@ -8,17 +8,25 @@ This package reproduces Chenchen Wang’s forest carbon monitoring benchmarks. L
 ![Monitoring cost, landscape carbon certainty and standing-stock retention at 1,000 ha](figures/Figure_6_MRV_Technology_Cost_Certainty_Pareto.png)
 *Figure 6. Monitoring cost, landscape certainty and standing-stock retention across 14 monitoring technology families (216 designs, 37 Pareto-optimal knots) at 1,000 ha, with the observed lifetime MRV cost interquartile range (USD 0.83–33.75 ha⁻¹, median USD 12.07 ha⁻¹).*
 
+## Release notes for v1.1.0 · 2026-12-06
+
+- Added the GCA20 independent canopy-height comparison across 20 landscapes on six continents. Median cover-gated R² rose from 0.514 at 10 m to 0.796 at 250 m. Median relative RMSE fell from 63.1% to 37.9%. At 30 m the four unseen European landscapes had median cover-gated R² of 0.799. The ungated model reached 0.900 at BavarianForest.
+- Added tests for the 15 km spherical exclusion around evaluation landscapes and for four-patch calibration at RioJari, where median held-out relative RMSE fell from 58.68% to 25.93%.
+- Added covariance-aware landscape error curves. At 100,000 ha the pan-tropical model gave 1,247.76 times the independent-cell standard error. Four local plots lowered the matched tropical country bias floor from 87.73 to 55.34 Mg/ha. With shrinkage, the matched site floor in leave-one-domain-out validation fell from 58.63 to 49.45 Mg/ha.
+- Added continuous cost–retained-share comparisons for project areas of 50–500,000 ha. At USD 1,500 per plot, the four-plot physics design was on the frontier over (740.74, 24,000) ha and the targeted 25% strip with four plots over (592.59, 1,055.72) ha. Endpoint values are rounded, and both intervals are open. Sharing four plots among ten 50 ha projects lowered the modeled budget from USD 120.25 to 12.25 per hectare. Shared-calibration accuracy remains untested.
+- Updated Figure 8 and added Figures 9, 10, S1 and S2 in PDF and PNG. The data manifest identifies the external canopy atlas, the omitted patch table and the inputs for offline verification. [Data manifest](DATA_MANIFEST.md)
+
 ## Reproduce the results
 
 Use Python 3.11 or later. From the repository root, run:
 
 ```sh
 pip install -r requirements.txt
-pytest
+python -m pytest
 python scripts/run_benchmark_verification.py
 ```
 
-All benchmark inputs ship in `data/`. The verifier checks their release digests, recalculates the benchmarks and prints a JSON result. A changed input or failed numerical comparison produces a nonzero exit status. The calculations run on CPU, offline.
+The default verification uses the summary inputs in `data/`. The verifier checks their release digests, recalculates the benchmarks and prints a JSON result. A changed input or failed numerical comparison produces a nonzero exit status. The calculations run on CPU, offline. The full patch table can also be checked with the optional command in the data manifest.
 
 ## Headline benchmarks
 
@@ -42,9 +50,9 @@ The REDD+ replay starts with project-level synthetic and observed forest loss. I
 
 | Directory | Contents |
 |---|---|
-| `src/` | Allometry, local calibration, design-based variance, geographic conformal intervals, uncertainty deductions, Pareto analysis and empirical estimators |
+| `src/` | Allometry, local calibration, design-based variance, geographic conformal intervals, uncertainty deductions, Pareto analysis and empirical estimators for landscape error and canopy transfer |
 | `data/` | Derived predictions, plot-year observations, project summaries, cost observations, performance tables and numerical references |
-| `figures/` | Graphical abstract, eight numbered vector PDFs, and the Figure 6 README cover PNG |
+| `figures/` | Graphical abstract, ten main figures and two supplementary figures in PDF, with PNGs for Figures 6, 8–10, S1 and S2 |
 | `scripts/` | Offline numerical verifier |
 | `tests/` | Estimator, benchmark and release-content tests |
 
