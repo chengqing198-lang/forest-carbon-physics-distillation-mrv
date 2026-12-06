@@ -1,4 +1,5 @@
 """Replay the headline benchmarks with packaged summaries and held-out measurements."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -8,13 +9,15 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from src.canopy_benchmark import canopy_metrics, verify_voronoi_table
+from src.spatial_aggregation import aggregation_metrics
 from src.conformal_registry import deduction, group_intervals
 from src.empirical_benchmarks import horizon_predictions, monitoring_portfolio
 from src.pareto_frontier import bootstrap_costs, frontier_cost, nondominated
 from src.physics_distillation import hybrid_strip, sparse_country_rmse
 
 DATA = ROOT / "data"
-REFERENCE_SHA256 = "71e9ff520617afd3740b2e6aaacf543cd3661279803bbf89c551f5cc4d2a850b"
+REFERENCE_SHA256 = "398010c221c2a2c56f6547a29b8a9b9fbb2b3ac48fb0555efaf4fa15258ee5e6"
 
 
 def text_digest(data):
@@ -136,6 +139,18 @@ def replay():
         equal(label+" costs",[len(values),values.median()],[s.observations,s["median"]],1e-10)
         metrics[label+"_median"] = float(values.median())
         metrics[label+"_records"] = len(values)
+    def receipt(name):
+        return json.loads((DATA / (name + ".json")).read_bytes())
+
+    canopy = receipt("GCA20_BENCHMARK_SUMMARY")
+    metrics.update(canopy_metrics(
+        read("gca20_cross_scale_metrics"), read("gca20_cross_scale_p95_metrics"),
+        read("gca20_across_site_summary"), read("gca20_sparse_calibration"), canopy,
+        receipt("GCA20_FIREWALL_RECEIPT")))
+    metrics.update(aggregation_metrics(
+        read("multiscale_aggregation_curves"), read("multiscale_error_decomposition"),
+        read("multiscale_mrv_pareto_grid"), read("multiscale_smallholder_pooling"),
+        receipt("MULTISCALE_AGGREGATION_SUMMARY"), designs))
     return metrics
 
 
@@ -154,8 +169,16 @@ def verify():
 
 
 if __name__=="__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--voronoi-csv", type=Path, help="Also replay the full external patch table")
+    args = parser.parse_args()
     try:
-        print(json.dumps(verify(),indent=2,allow_nan=False))
+        report = verify()
+        if args.voronoi_csv:
+            patch_table = pd.read_csv(args.voronoi_csv, low_memory=False, float_precision="round_trip")
+            summary = json.loads((DATA / "GCA20_BENCHMARK_SUMMARY.json").read_bytes())
+            report["voronoi_table"] = verify_voronoi_table(patch_table, summary)
+        print(json.dumps(report, indent=2, allow_nan=False))
     except (ValueError,ArithmeticError,OSError,KeyError,IndexError) as error:
         print(json.dumps({"result":"FAIL","reason":str(error)}))
         raise SystemExit(1)
