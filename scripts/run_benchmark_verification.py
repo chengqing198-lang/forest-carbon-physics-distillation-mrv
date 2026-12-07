@@ -15,9 +15,10 @@ from src.conformal_registry import deduction, group_intervals
 from src.empirical_benchmarks import horizon_predictions, monitoring_portfolio
 from src.pareto_frontier import bootstrap_costs, frontier_cost, nondominated
 from src.physics_distillation import hybrid_strip, sparse_country_rmse
+from src.sensitivity_audits import sensitivity_metrics
 
 DATA = ROOT / "data"
-REFERENCE_SHA256 = "398010c221c2a2c56f6547a29b8a9b9fbb2b3ac48fb0555efaf4fa15258ee5e6"
+REFERENCE_SHA256 = "924c30eb06f95610ebae48f99cc7e445508b66812658cb8b317721a98c71c84c"
 
 
 def text_digest(data):
@@ -151,6 +152,12 @@ def replay():
         read("multiscale_aggregation_curves"), read("multiscale_error_decomposition"),
         read("multiscale_mrv_pareto_grid"), read("multiscale_smallholder_pooling"),
         receipt("MULTISCALE_AGGREGATION_SUMMARY"), designs))
+    metrics.update(sensitivity_metrics(
+        read("trajectory_dedup_metrics"), read("neon_wd_covariance_counterfactual"),
+        read("tropical_k4_new_site_audit"), read("frontier_gca20_metric_temporal_gates"),
+        read("frontier_gca20_voronoi_geographic_cal"), read("frontier_biomass_strict_gates"),
+        read("calibration_review_gca20_height"), read("calibration_review_bareground_10m"),
+        read("calibration_review_biomass_conservation")))
     return metrics
 
 
