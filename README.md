@@ -2,21 +2,27 @@
 
 This package reproduces Chenchen Wang’s forest carbon monitoring benchmarks. Lidar teaches a model of canopy structure. A small field sample estimates the local relationship between that structure and dry biomass. The analysis compares the cost of improving a landscape inventory with the value of measuring a change in stock or crediting avoided forest loss.
 
-- **Preprint (Zenodo `v1.2.1` DOI)**: [10.5281/zenodo.24920374](https://doi.org/10.5281/zenodo.24920374) (Concept DOI: [10.5281/zenodo.24837438](https://doi.org/10.5281/zenodo.24837438))
+- **Preprint (Zenodo `v1.3.0` Concept DOI)**: [10.5281/zenodo.24837438](https://doi.org/10.5281/zenodo.24837438)
 - **Software archive (Zenodo Concept DOI)**: [10.5281/zenodo.24837554](https://doi.org/10.5281/zenodo.24837554)
 
-| Physics-Factorized Distillation Architecture (`Figure S3`) | MRV Cost–Certainty Pareto Frontier (`Figure 6`) |
+| Physics-Factorized Distillation Architecture (`Figure 1`) | MRV Cost–Certainty Pareto Frontier (`Figure 7`) |
 | :---: | :---: |
-| ![Physics-factorized carbon distillation architecture](figures/Figure_S3_Physics_Distillation_Architecture.png) | ![MRV technology cost-certainty Pareto frontier](figures/Figure_6_MRV_Technology_Cost_Certainty_Pareto.png) |
+| ![Physics-factorized carbon distillation architecture](figures/Figure_1_Physics_Distillation_Architecture.png) | ![MRV technology cost-certainty Pareto frontier](figures/Figure_7_MRV_Technology_Cost_Certainty_Pareto.png) |
 
-*Left (`Figure S3`): Five-seed physics-factorized carbon distillation architecture separating canopy structure (`S`) from effective wood density (`ρₖ`) with heteroscedastic `β-NLL` and split-conformal calibration. Right (`Figure 6`): Monitoring cost, landscape certainty, and ART TREES v2.0 / Verra VM0047 standing-stock retention across 14 monitoring technology families (`216` designs, `37` Pareto-optimal knots) at `1,000 ha`.*
+*Left (`Figure 1`): Five-seed physics-factorized carbon distillation architecture separating canopy structure (`S`) from effective wood density (`ρₖ`) with heteroscedastic `β-NLL` and split-conformal calibration. Right (`Figure 7`): Monitoring cost, landscape certainty, and ART TREES v2.0 / Verra VM0047 standing-stock retention across 14 monitoring technology families (`216` designs, `37` Pareto-optimal knots) at `1,000 ha`.*
+
+## Release notes for v1.3.0 · 2026-12-07
+
+- **Promoted Main Figure 1 deep-learning architecture & renumbered publication figure suite**: Promoted the five-panel (`A–E`) physics-factorized distillation architecture plate directly into Main Text Section 2.2 as **`Figure 1`**, shifting existing main figures cleanly to **`Figures 2–11`** and supplementary plates to **`Figures S1–S2`** across the unified Times New Roman `159.20 mm` vector suite (`14/14` figures passing strict multi-channel scene-graph audits).
+- **Strengthened cross-scale MRV decision framing & operational boundary guards**: Explicitly decoupled physical canopy/wood-density uncertainty from ART TREES v2.0 and Verra VM0047 uncertainty deductions across all 14 monitoring families and 216 designs at `1,000 ha`, anchored independent 20-landscape airborne lidar checks (`10 m` to `250 m`, `15 km` exclusion buffer, RioJari cloud limit), and highlighted unseen-site Indo-Malayan transfer (`125.179 → 160.361 Mg ha⁻¹`) alongside untested empirical accuracy for modeled `USD 12.25 ha⁻¹` smallholder cost pooling.
+- **Full numerical and citation parity**: All `37` benchmark inputs (`123` reproduced metrics) and `77/77` verified bibliography DOIs are 100% conserved.
 
 ## Release notes for v1.2.1 · 2026-12-07
 
 - **Deduplicated trajectories, wood-density covariance & strict unseen-site `k = 4` audit**: Merged duplicated China country labels across the 2017–24 trajectory cohort (`N = 708`, young `n = 17` RMSE `115.530 → 110.252 Mg ha⁻¹`), refreshed pure-vector **Figure 7** (retrospective panel c label and `110.3` panel d RMSE), documented NEON between-site wood-density covariance (`98.43%`), and paired within-country `k = 4` scores (`107.665`) with unseen-site (`106.402`) and strict four-distinct-site (`106.984 Mg ha⁻¹`) sensitivity checks.
 - **New Figure S3 (pure-vector architecture diagram)**: Added the modular tensor-flow architecture plate (`figures/Figure_S3_Physics_Distillation_Architecture.pdf` and `.png`) detailing the five-seed physics-factorized distiller and split-conformal head.
 - **Dual-strict frontier sensitivity (`Supplementary Note S15`, `Table S17`)**: Added contemporaneous high-pulse (`n = 14`, 2019–2021) predictive `R²` comparisons, `789` common-support 1 km Voronoi cells under `2 km` and `3 km` geographic half-splits (`Cover-gated Physics 1.001 m` vs `Tolan 2.208 m`), joint measurement-gated NEON (`n = 650`) and pan-tropical (`n = 59`) cohorts, and repeat-plot opening-density sensitivity.
-- **Option A calibration & orbital-anchor sensitivity (`Supplementary Note S16`, `Table S18`)**: Evaluated LOLO ridge-shrunk affine and unit-invariant zero-preserving power-law height calibrators on 1 km cells (`1.337 → 0.640` and `1.007 m` typical, with worst-draw affine tail widening `6.057 → 10.496 m` and raw `λ = 2` metre-to-centimetre drift up to `11.106 m`), 10 m bare-ground inflation (up to `+46.89 pp`), and cross-task biomass calibration (`51.95%` positive stock at zero canopy structure; NEON uncalibrated `115.983` beats every 4-plot calibrator), confirming why operational biomass calibration retains the strictly multiplicative density factor and defers auxiliary GEDI/ICESat-2 height anchoring.
+- **Calibration functional-form & orbital-anchor sensitivity (`Supplementary Note S16`, `Table S18`)**: Evaluated LOLO ridge-shrunk affine and unit-invariant zero-preserving power-law height calibrators on 1 km cells (`1.337 → 0.640` and `1.007 m` typical, with worst-draw affine tail widening `6.057 → 10.496 m` and raw `λ = 2` metre-to-centimetre drift up to `11.106 m`), 10 m bare-ground inflation (up to `+46.89 pp`), and cross-task biomass calibration (`51.95%` positive stock at zero canopy structure; NEON uncalibrated `115.983` beats every 4-plot calibrator), confirming why operational biomass calibration retains the strictly multiplicative density factor and defers auxiliary GEDI/ICESat-2 height anchoring.
 
 ## Release notes for v1.1.0 · 2026-12-06
 
@@ -62,7 +68,7 @@ The REDD+ replay starts with project-level synthetic and observed forest loss. I
 |---|---|
 | `src/` | Allometry, local calibration, design-based variance, geographic conformal intervals, uncertainty deductions, Pareto analysis and empirical estimators for landscape error and canopy transfer |
 | `data/` | Derived predictions, plot-year observations, project summaries, cost observations, performance tables and numerical references |
-| `figures/` | Graphical abstract, ten main figures and three supplementary figures in PDF, with PNGs for Figures 6–10 and S1–S3 |
+| `figures/` | Graphical abstract, eleven main figures (promoted Figure 1 architecture plus Figures 2–11) and two supplementary figures (S1–S2) in PDF, with PNGs for Figure 1, Figures 7–11, and S1–S2 |
 | `scripts/` | Offline numerical verifier |
 | `tests/` | Estimator, benchmark and release-content tests |
 
