@@ -2,7 +2,7 @@ import pytest
 from scripts import run_benchmark_verification as verifier
 
 
-def test_v12_remediation_and_option_a_benchmarks():
+def test_v12_remediation_and_calibration_benchmarks():
     m = verifier.replay()
     assert m["v12_dedup_traj_all_rmse"] == pytest.approx(117.719, abs=0.001)
     assert m["v12_dedup_traj_young_rmse"] == pytest.approx(110.252, abs=0.001)
