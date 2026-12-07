@@ -1,0 +1,40 @@
+sample,n,model,protocol,metric,value
+NEON-31,804,Naive_Raw64D,siteID decomposition,total_cov,-0.014583176833851817
+NEON-31,804,Naive_Raw64D,siteID decomposition,between_cov,-0.014354344251240421
+NEON-31,804,Naive_Raw64D,siteID decomposition,within_cov,-0.00022883258261139453
+NEON-31,804,Naive_Raw64D,siteID decomposition,between_share_pct,98.430845451450537
+NEON-31,804,Naive_Raw64D,siteID decomposition,pooled_r,-0.45227062293717601
+NEON-31,804,Naive_Raw64D,siteID decomposition,between_r,-0.57205600368510312
+NEON-31,804,Naive_Raw64D,siteID decomposition,within_r,-0.036069572624624555
+NEON-31,804,Naive_Raw64D,packing correlation,dem_elev,0.55092307198456913
+NEON-31,804,Naive_Raw64D,packing correlation,bio01,-0.30786982368355725
+NEON-31,804,Naive_Raw64D,packing correlation,bio12,-0.24546491173367421
+NEON-31,804,Naive_Raw64D,packing correlation,bio04,0.0093578270825394761
+NEON-31,804,Naive_Raw64D,packing correlation,bio15,0.1926456296738136
+NEON-31,804,Naive_Raw64D,packing correlation,conifer_agb_frac,0.44489988570438771
+NEON-31,804,Naive_Raw64D,packing correlation,H_ALS_mean,-0.084878516479220997
+NEON-31,804,Naive_Raw64D,packing correlation,plot_lon,-0.14810891123798728
+NEON-31,804,Naive_Raw64D,packing correlation,plot_lat,0.22828555659001687
+NEON-31,804,Naive_Raw64D,packing correlation,H_ALS_p95,0.076826532037999995
+NEON-31,794,Naive_Raw64D,packing correlation,H_field_lorey_m,0.1153068253690889
+NEON-31,804,Naive_Raw64D,packing correlation,V_ALS_m3_ha,-0.084878516479220956
+NEON-31,804,Naive_Raw64D,packing correlation,canopy_cover_2m,-0.26676754779678646
+NEON-31,804,M4 optical-climate log-WD,site held out,r_vs_WD_gcm3,0.61211600098237162
+NEON-31,804,M4 optical-climate log-WD,site held out,r_vs_log_WD,0.64348599205497758
+NEON-31,804,Naive_Raw64D,measured ALS,log_AGB_RMSE,0.59702823266606886
+NEON-31,804,Naive_Raw64D,"31 shared Sentinel features, held-site volume prediction",log_AGB_RMSE,0.80721397615399093
+NEON-31,804,OrthoEmbed_VectorCF,measured ALS,log_AGB_RMSE,0.62097108881410334
+NEON-31,804,OrthoEmbed_VectorCF,"31 shared Sentinel features, held-site volume prediction",log_AGB_RMSE,0.88625098783659928
+NEON-31,804,M4c_SemiSup_PureS,frozen 1B satellite-only,log_AGB_RMSE,0.70749087338115135
+Exp1E QC,707,Naive_Raw64D,"held tile, tropical training labels",log_AGB_RMSE,0.52044814128112193
+Exp1E QC,707,Naive_Raw64D,"held tile, tropical training labels",strict_minus_natural_log_bias,-0.15083871147992106
+Exp1E QC,707,Naive_Raw64D,"held tile, tropical training labels",managed_minus_natural_log_bias,-0.12445664770638629
+Exp1E QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",log_AGB_RMSE,0.65855124816388588
+Exp1E QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",strict_minus_natural_log_bias,0.12534191407306527
+Exp1E QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",managed_minus_natural_log_bias,0.14889404306851955
+Exp1E QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,log_AGB_RMSE,0.64218571306272187
+Exp1E QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,strict_minus_natural_log_bias,0.0075599648021318355
+Exp1E QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,managed_minus_natural_log_bias,0.033230566822532059
+Exp1E QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,log_AGB_RMSE,0.56734034174489389
+Exp1E QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,strict_minus_natural_log_bias,-0.049668170251035697
+Exp1E QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,managed_minus_natural_log_bias,-0.026270446296041243

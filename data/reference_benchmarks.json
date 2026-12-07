@@ -415,6 +415,82 @@
     "vm0047_Strip25_4_through_ha": [
       1055.72,
       0.005
+    ],
+    "v12_dedup_traj_all_rmse": [
+      117.71916998299417,
+      1e-06
+    ],
+    "v12_dedup_traj_young_rmse": [
+      110.25207760299665,
+      1e-06
+    ],
+    "v12_dedup_traj_young_r2": [
+      -1.8065413605947893,
+      1e-06
+    ],
+    "v12_neon_wd_between_share_pct": [
+      98.43084545145054,
+      1e-06
+    ],
+    "v12_trop_k4_new_site_rmse": [
+      106.40234908761562,
+      1e-06
+    ],
+    "v12_frontier14_deep_cor2": [
+      0.635313,
+      1e-06
+    ],
+    "v12_frontier14_tolan_pred_r2": [
+      0.11059058108080094,
+      1e-06
+    ],
+    "v12_voronoi_3km_covergated_rmse": [
+      1.0006400048740787,
+      1e-06
+    ],
+    "v12_neon_joint650_deep_rmse": [
+      119.59141987949758,
+      1e-06
+    ],
+    "v12_trop_joint59_deep_rmse": [
+      118.4160444253031,
+      1e-06
+    ],
+    "v12_optA_gca3km_m1_typical": [
+      1.3371028022576263,
+      1e-06
+    ],
+    "v12_optA_gca3km_affine_typical": [
+      0.6401752184327799,
+      1e-06
+    ],
+    "v12_optA_gca3km_affine_max": [
+      10.496370137544972,
+      1e-06
+    ],
+    "v12_optA_gca3km_power_typical": [
+      1.0067368061158315,
+      1e-06
+    ],
+    "v12_optA_credo_power_bare_gt2_pct": [
+      16.618288144603934,
+      1e-06
+    ],
+    "v12_optA_trop_4site_affine_rmse": [
+      99.77505006917046,
+      1e-06
+    ],
+    "v12_optA_trop_4site_affine_poszero_pct": [
+      51.95,
+      1e-06
+    ],
+    "v12_optA_neon_uncal_rmse": [
+      115.98284580436385,
+      1e-06
+    ],
+    "v12_optA_neon_affine_rmse": [
+      120.57398276158965,
+      1e-06
     ]
   },
   "sha256": {
@@ -445,6 +521,15 @@
     "multiscale_error_decomposition.csv": "c6c1b8b307a9ccb85d69443c9cec4bdf41c0d00c6f846dcd5fc27c14ddf6b646",
     "MULTISCALE_AGGREGATION_SUMMARY.json": "47df903c142c9037296c84daa037cc79a9e8ed2791396eec1df984766651c307",
     "multiscale_mrv_pareto_grid.csv": "ac1c442f82478cff846b38e395fe302f49ef3182f395cf6070811c8c06f28ae7",
-    "multiscale_smallholder_pooling.csv": "5c3957151711cc8a59f7f72ed0e3a79ef5ee454cbfc9b78464e3ff0d3c3fb306"
+    "multiscale_smallholder_pooling.csv": "5c3957151711cc8a59f7f72ed0e3a79ef5ee454cbfc9b78464e3ff0d3c3fb306",
+    "calibration_review_bareground_10m.csv": "765099f2c1ab804ba71284b6d47678058b90a994cf6750599fc5ccddbe426001",
+    "calibration_review_biomass_conservation.csv": "b6e43c61f333a8f02e860b0c785a6ee618b70987a3cc67b7b65cf8c9bdebeeef",
+    "calibration_review_gca20_height.csv": "6de960b1e6aef54850861de6168c084786d1df1f737464456268aa0ca92db5fb",
+    "frontier_biomass_strict_gates.csv": "bfc40781b7a86eb6f964108027251a954c0e484b9c35679171c0ecfdbbc9f49d",
+    "frontier_gca20_metric_temporal_gates.csv": "4b7b8db6a38835fee3c295464418bcd5eec74dc1cc645a67e3b6cf29060d6194",
+    "frontier_gca20_voronoi_geographic_cal.csv": "d6614c914e5646dd798e18b25094037a7717f058fe470bd5d600be6b4e791eab",
+    "neon_wd_covariance_counterfactual.csv": "263821b4a032bdd2a1a2ac427fd57b18e854cab4addfa68c10916fc9d7a63928",
+    "trajectory_dedup_metrics.csv": "6a51d5201c9cf54ee45b47819703079ba82e4dc2f80ab3fc18866e75e7ec545a",
+    "tropical_k4_new_site_audit.csv": "c3d22ef61e0c4c08a9ca466148acdd28c3d24e3c3c86891b9f99479298786976"
   }
 }
