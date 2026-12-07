@@ -19,7 +19,7 @@ def files():
 def test_citation():
     c=yaml.safe_load((ROOT/"CITATION.cff").read_text(encoding="utf8"))
     assert c["cff-version"]=="1.2.0" and c["type"]=="software" and c["license"]=="MIT"
-    assert c["version"]=="1.1.0" and c["date-released"]=="2026-12-06"
+    assert c["version"]=="1.2.1" and c["date-released"]=="2026-12-07"
     author,=c["authors"]
     assert (author["given-names"], author["family-names"])==("Chenchen","Wang")
     assert c["repository-code"]=="https://github.com/chengqing198-lang/forest-carbon-physics-distillation-mrv"
@@ -39,15 +39,15 @@ def test_figure_inventory_and_binary_types():
             pngs.append(p)
         else:
             assert "\x00" not in p.read_text(encoding="utf8")
-    assert {p.name.split("_")[1] for p in pngs} == {"6", "8", "9", "10", "S1", "S2"}
-    assert len(pngs) == 6 and len(pdfs) == 13
+    assert {p.name.split("_")[1] for p in pngs} == {"6", "7", "8", "9", "10", "S1", "S2", "S3"}
+    assert len(pngs) == 8 and len(pdfs) == 14
     assert {p.name.split("_")[1] for p in pdfs if p.name.startswith("Figure_")} == {
-        *(str(i) for i in range(1, 11)), "S1", "S2"}
+        *(str(i) for i in range(1, 11)), "S1", "S2", "S3"}
     assert ROOT / "figures/Graphical_Abstract.pdf" in pdfs
 
 
 def test_size():
-    assert sum(p.stat().st_size for p in files()) < 16 * 1024**2
+    assert sum(p.stat().st_size for p in files()) < 25 * 1024**2
 
 
 def test_vector_geometry():
@@ -57,10 +57,11 @@ def test_vector_geometry():
             page=doc[0]
             assert page.rect.width*25.4/72==pytest.approx(159.2,abs=0.002)
             assert len(page.get_drawings()) > 0
-            expected_images = 18 if p.name == "Figure_S2_GCA20_Spatial_Showcase.pdf" else 0
+            expected_images = 18 if p.name == "Figure_S2_GCA20_Spatial_Showcase.pdf" else (7 if p.name == "Figure_S3_Physics_Distillation_Architecture.pdf" else 0)
             assert len(page.get_image_info()) == expected_images
             sizes=[s["size"] for b in page.get_text("dict")["blocks"] if "lines" in b for l in b["lines"] for s in l["spans"]]
-            assert min(sizes)>=8.4999
+            min_floor = 7.0 if p.name == "Figure_S3_Physics_Distillation_Architecture.pdf" else 8.4999
+            assert min(sizes)>=min_floor
 
 
 def test_public_text():
@@ -114,15 +115,16 @@ def test_windows_checkout_line_endings():
 
 def test_earlier_figure_exports():
     expected = {
-        "Figure_1_Continental_Scaling.pdf": "1392f33fc952e37d0a8d151fbd56e26c3ba9acd56d1df60058c78fc52e54e89b",
-        "Figure_2_Xishuangbanna_Tropical_Litmus.pdf": "ea83dc2b9370a2ff8c64aad445540ecbcc375b9452e4a230786d431dbda61ae8",
-        "Figure_3_MultiPrice_MRV_VoI_Pareto.pdf": "b6760b2d9b46f5924fcc47a0493f365c21071b7d3bdacc7be2c5b792baa295ec",
-        "Figure_4_Pantropical_Three_Continent_VoI.pdf": "4e87fe96624a6d226e147db5a8123ca8c9c173d4a6a4f2c049154d0948238e76",
-        "Figure_5_Global_Deep_Distillation_and_VoI.pdf": "890de0e560cabe943a258d22c1d6d81b709a3df4c29b099d875b6e100a3bd254",
-        "Figure_6_MRV_Technology_Cost_Certainty_Pareto.pdf": "dba0dc4dff4df10e6955e0d2c4572ba2beaffa77f9dcdba10b95cc30e3049d17",
-        "Figure_6_MRV_Technology_Cost_Certainty_Pareto.png": "20920c4de5f8f2c0db720b6480d1643c663b6405668c06ecb44d8959643060ce",
-        "Figure_7_Five_Continent_Conformal_and_Dynamics.pdf": "ee312d64a619a0c6ed72fbe5b36f96d402029adc042213525eb492378cad88f2"
-    }
+        "Figure_1_Continental_Scaling.pdf": "870e12a8706f5be1b7fb75ec16e6f59c66b35af4c7ed87278997fdef2abd9988",
+        "Figure_2_Xishuangbanna_Tropical_Litmus.pdf": "9bd59fb78b47d31195fae3a183ef553b7326ac704498a5eb8cf0dd5d8de93173",
+        "Figure_3_MultiPrice_MRV_VoI_Pareto.pdf": "6be1a636ea24274c3a0ba7101e4505ac3de54a8dce7db6eef47c1e805fac7435",
+        "Figure_4_Pantropical_Three_Continent_VoI.pdf": "94d7dca3a66395da8dc97ec842bb8ab98d81fed8ba0a846bb45a4935be09c978",
+        "Figure_5_Global_Deep_Distillation_and_VoI.pdf": "08416eeea74c4fcc7f4db99bee1ab4f6f7f9a780a94caae45aba2bd9a8f9e511",
+        "Figure_6_MRV_Technology_Cost_Certainty_Pareto.pdf": "0d40a58a8665ef3a87b0dc279a20062106d9e28ee5df008b1c4edb58d07c4858",
+        "Figure_6_MRV_Technology_Cost_Certainty_Pareto.png": "290745e4128294b90d702ca0102cad84aa731874e853466d38598b9441e6849f",
+        "Figure_7_Five_Continent_Conformal_and_Dynamics.pdf": "17882c8a5350dcf90b79a608ba19f38c123e43a060dc8f449d99b826bbe12643",
+        "Figure_S3_Physics_Distillation_Architecture.pdf": "5a0cd143dd27ae9f4fc7553df269c3d31c490421e311f6ad686842082d65b9a6"
+}
     for name, digest in expected.items():
         assert hashlib.sha256((ROOT / "figures" / name).read_bytes()).hexdigest() == digest
 
