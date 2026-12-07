@@ -1,0 +1,24 @@
+{
+  "title": "Forest carbon physics-factorized distillation and MRV Pareto frontier replication",
+  "upload_type": "software",
+  "version": "1.2.1",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "orcid": "0009-0005-4884-3861",
+      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+    }
+  ],
+  "description": "Replication code, summary tables, unit tests, and Times New Roman publication figures (including five-panel 3D/2D Figure S3 architecture diagram) for Physics-factorized carbon distillation and the appropriate-technology Pareto frontier for forest carbon monitoring (Zenodo Preprint v1.2.1, DOI 10.5281/zenodo.24920374).",
+  "access_right": "open",
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24920374",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # Replication data manifest
 
-**v1.1.0 · 2026-12-06** · Chenchen Wang
+**v1.2.1 · 2026-12-07** · Chenchen Wang
 
-The default verifier uses 28 data inputs. `data/reference_benchmarks.json` records their SHA-256 digests after CRLF-to-LF normalization and the numerical tolerance for each reported result. All canopy heights are in metres. Biomass is in Mg of dry aboveground biomass per hectare.
+The default verifier uses 37 data inputs. `data/reference_benchmarks.json` records their SHA-256 digests after CRLF-to-LF normalization and the numerical tolerance for each reported result. All canopy heights are in metres. Biomass is in Mg of dry aboveground biomass per hectare.
 
 ## GCA20 canopy transfer
 
@@ -55,3 +55,18 @@ The eight new CSVs and both GCA20 receipts preserve the audited file bytes. The 
 | Avoided forest loss | `redd52_project_summary.csv`, `redd52_regime_portfolio_summary.csv` |
 
 The code and tests use the MIT license. Author-created tables, figures and documentation use CC BY 4.0. Source datasets retain their providers’ terms. Identifiers and access conditions for the earlier inputs are listed separately. [Data sources](DATA_SOURCES.md) · [License](LICENSE)
+
+
+## v1.2.1 remediation, dual-strict frontier and Option A sensitivity tables
+
+| File in `data/` | Contents |
+|---|---|
+| `trajectory_dedup_metrics.csv` | Deduplicated single-China 8-year trajectory metrics (`N = 708` total, `637` natural, `71` managed, `17` young). |
+| `neon_wd_covariance_counterfactual.csv` | NEON-31 between-site vs within-site wood-density covariance decomposition (`98.43%` between sites) and satellite-only EO counterfactuals. |
+| `tropical_k4_new_site_audit.csv` | Pan-tropical four-plot country calibration paired with unseen-site assessment (`107.665` vs `106.402 Mg ha⁻¹`). |
+| `frontier_gca20_metric_temporal_gates.csv` | Contemporaneous high-pulse (`n = 14`) canopy-height metrics (`cor²`, strict predictive `R²`, bias share) and all-20 cross-scale predictive `R²`. |
+| `frontier_gca20_voronoi_geographic_cal.csv` | Common-support 1 km Voronoi cells (`n = 789`, 19 landscapes) and 2 km / 3 km geographic half-split four-cell calibration. |
+| `frontier_biomass_strict_gates.csv` | Joint measurement-gated NEON (`n = 650`) and pan-tropical (`n = 59`) biomass audits, strict four-distinct-site `k = 4` transfer, and repeat-plot opening-density alignment. |
+| `calibration_review_gca20_height.csv` | Option A 1 km height comparison of pure multiplicative (`M1`), LOLO ridge-shrunk affine, and unit-invariant zero-preserving power-law calibrators (plus metre-to-centimetre unit drift). |
+| `calibration_review_bareground_10m.csv` | 10 m showcase pixel bare-ground (`ALS < 0.5 m`) false-tree inflation audit across six calibrators and 36 model-direction cases. |
+| `calibration_review_biomass_conservation.csv` | Cross-task biomass calibration (`Exp1E` plot-draw & strict four-site unseen; `NEON-31` `k = 4`) quantifying zero-stock conservation (`51.95%` affine violation) and NEON degradation. |
