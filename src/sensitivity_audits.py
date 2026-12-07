@@ -1,4 +1,4 @@
-"""Verify v1.2.1 remediation, dual-strict frontier, and Option A calibration audits."""
+"""Verify v1.2.1 remediation, dual-strict frontier, and calibration functional-form audits."""
 import pandas as pd
 
 
@@ -89,7 +89,7 @@ def sensitivity_metrics(
     out["v12_neon_joint650_deep_rmse"] = float(r_neon650["value"])
     out["v12_trop_joint59_deep_rmse"] = float(r_trop59["value"])
 
-    # 5. Option A calibration review (GCA20 3 km lo->hi, Credo 10 m bare ground, Exp1E strict 4-site & NEON k=4)
+    # 5. Calibration functional-form review (GCA20 3 km lo->hi, Credo 10 m bare ground, Exp1E strict 4-site & NEON k=4)
     r_h_m1 = _one(
         cal_height,
         level="site_median",
