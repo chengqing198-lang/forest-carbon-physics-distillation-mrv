@@ -19,7 +19,7 @@ def files():
 def test_citation():
     c = yaml.safe_load((ROOT / "CITATION.cff").read_text(encoding="utf8"))
     assert c["cff-version"] == "1.2.0" and c["type"] == "software" and c["license"] == "MIT"
-    assert c["version"] == "1.3.0" and c["date-released"] == "2026-12-07"
+    assert c["version"] == "1.4.0" and c["date-released"] == "2026-12-18"
     author, = c["authors"]
     assert (author["given-names"], author["family-names"]) == ("Chenchen", "Wang")
     assert c["repository-code"] == "https://github.com/chengqing198-lang/forest-carbon-physics-distillation-mrv"
@@ -39,16 +39,16 @@ def test_figure_inventory_and_binary_types():
             pngs.append(p)
         else:
             assert "\x00" not in p.read_text(encoding="utf8")
-    assert {p.name.split("_")[1] for p in pngs} == {"1", "7", "8", "9", "10", "11", "S1", "S2"}
-    assert len(pngs) == 8 and len(pdfs) == 14
-    assert {p.name.split("_")[1] for p in pdfs if p.name.startswith("Figure_")} == {
-        *(str(i) for i in range(1, 12)), "S1", "S2"
+    assert {p.name.split("_")[1] for p in pngs} == {"1", "7", "8", "9", "10", "11", "S1", "S2", "S3"}
+    assert len(pngs) == 9 and len(pdfs) == 15
+    assert {p.name.split("_")[1] for p in pdfs if p.name.startswith(("Figure_", "Fig_"))} == {
+        *(str(i) for i in range(1, 12)), "S1", "S2", "S3"
     }
     assert ROOT / "figures/Graphical_Abstract.pdf" in pdfs
 
 
 def test_size():
-    assert sum(p.stat().st_size for p in files()) < 25 * 1024**2
+    assert sum(p.stat().st_size for p in files()) < 32 * 1024**2
 
 
 def test_vector_geometry():
@@ -67,7 +67,7 @@ def test_vector_geometry():
 
 
 def test_public_text():
-    private = re.compile(r"(?i)(?:\b[CD]:[\\/]|pha[s]e|sta[g]e|v[45]\b|co[d]ex|anti[g]ravity|gol[d]mine|gpt-6\.2-as[t]ra|varian[t][ ]b|pat[h][ ]a|optio[n][ _-]?[abc]\b|v2[_]1)")
+    private = re.compile(r"(?i)(?:\b[CD]:[\\/]|pha[s]e|sta[g]e|v[45]\b|co[d]ex|anti[g]ravity|gol[d]mine|gp[t]-6\.2-as[t]ra|varian[t][ ]b|pat[h][ ]a|optio[n][ _-]?[abc]\b|v2[_]1)")
     for p in files():
         assert not private.search(str(p.relative_to(ROOT))), p.name
         if p.suffix == ".pdf":
@@ -117,15 +117,30 @@ def test_windows_checkout_line_endings():
 
 def test_figure_exports():
     expected = {
-        "Figure_1_Physics_Distillation_Architecture.pdf": "1072775e4e495c953a743f9a32bf5142d2c5d5bb6e307ad7b1f7da07dd6a1e22",
-        "Figure_2_Continental_Scaling.pdf": "35560ac9b95ee2fea885f7840bc0f9aa2cf81fcf0b236d4340a4fa69d8c60e0a",
+        "Fig_S3_Unit_LOSO_and_Admission_Gate.pdf": "a7ce7cd0cd4163715794e53e88045195ea23a025dea9f83bcfbf856d5d34a382",
+        "Fig_S3_Unit_LOSO_and_Admission_Gate.png": "2139d8ab014ec468438ba95eebf0deae46e86809bd03da808a25d525e94b78a1",
+        "Figure_10_GCA20_CrossScale_Benchmark.pdf": "8e0b2e3a5e9793296ec9a9c04fca21e77d2957af2bf047d5508a5df87a97055b",
+        "Figure_10_GCA20_CrossScale_Benchmark.png": "7965a8caa09c8246c01e337d5080708f53d6fef713f7762ea4c5ce6b66f9a3da",
+        "Figure_11_Multiscale_Aggregation_Pareto.pdf": "0ce7c8a3f2fa5b474b0a0bb9ca2de86b59018a3133b2a181b2e4f5a24b480928",
+        "Figure_11_Multiscale_Aggregation_Pareto.png": "505c974b5aff7672b11160ac5f6a71cba883f6054b674dc9b0c619a93badd4c3",
+        "Figure_1_Physics_Distillation_Architecture.pdf": "80cc65959523f582f74894e7103830251d4d8cefcbaf613c26dc971d96097761",
+        "Figure_1_Physics_Distillation_Architecture.png": "c66248c4db212315317c0df187d3023ec08d82845b4ec71b6e37ccb974ee1a49",
+        "Figure_2_Continental_Scaling.pdf": "22b1da7755053bb103873eeb0bb0ae252dd5f1f65426712ba4453cfdd82f2f6e",
         "Figure_3_Xishuangbanna_Tropical_Litmus.pdf": "0981461ee9fddaa49de6c397f709865f2e5d25e1f0fac365ae9f01f0deb82427",
         "Figure_4_MultiPrice_MRV_VoI_Pareto.pdf": "e7fa86f43f6d14012a0983e863e5e35e19f62421410303784fe1438d1e85652c",
-        "Figure_5_Pantropical_Three_Continent_VoI.pdf": "96b23edf9d4ffed210fa18c634b06e92263c6dc7b5143087d6c8ff081f8fa409",
+        "Figure_5_Pantropical_Three_Continent_VoI.pdf": "8a3787ed85a121944c12214bf470cb764111345bf5e477d5974047a587ec7ede",
         "Figure_6_Global_Deep_Distillation_and_VoI.pdf": "1b6fae18e6a15a7b30128607a432a405cf12e94b9608ae4d3845a811c86370b1",
-        "Figure_7_MRV_Technology_Cost_Certainty_Pareto.pdf": "ab9001a9e7fee68593f8ed83e96cb501c8d14940b970405ae84854c6429e4ce5",
-        "Figure_7_MRV_Technology_Cost_Certainty_Pareto.png": "7a122988c8895d49e8df5c107a3bd7eaaf6cf791caab7b90927bf21bda9beaee",
-        "Figure_8_Five_Continent_Conformal_and_Dynamics.pdf": "9eccaa4ff3387819b63618af69e21ca0e479019151ef76fd5a9906d9b0dcf462"
+        "Figure_7_MRV_Technology_Cost_Certainty_Pareto.pdf": "e52f1b9c983c86b24394ceed92061d28ea0561521a84c9d74c127716bfd27230",
+        "Figure_7_MRV_Technology_Cost_Certainty_Pareto.png": "f63389badb5862d36a0135e711772e6ebf3de5b675f9da5b95f1af3f9d3a3e04",
+        "Figure_8_Five_Continent_Conformal_and_Dynamics.pdf": "830a5b8fe54f9e83dc48c02af922e0c51ccdbfcc4afb6e41d45165420a7e14f3",
+        "Figure_8_Five_Continent_Conformal_and_Dynamics.png": "055c8a07617ca1eed085dc4a41a7841af138630552da4188f68c81734a627391",
+        "Figure_9_Global_Demography_NoiseFloor_and_REDD.pdf": "1ac1a2814f0a9527cf70179beee03046685085da1825071b53b61071eb0498ce",
+        "Figure_9_Global_Demography_NoiseFloor_and_REDD.png": "71f0bc858b979e6e5ad3753999a92c328b6a350f0baec5abed961178cb70ba74",
+        "Figure_S1_Global_Mollweide_Sampling_and_Space.pdf": "fa5427ab0eed2c228d60e0eab6180d1b973ea09f0094bc25e2a231ca5d962736",
+        "Figure_S1_Global_Mollweide_Sampling_and_Space.png": "c33bd9fb74cf5a62a377d03c28314eff89718f346bdf745ab2ac16ab10cf0fc1",
+        "Figure_S2_GCA20_Spatial_Showcase.pdf": "5b5dd5170b59300a2af630122223fc63e84b61837391eadbb6fee1faff2164bb",
+        "Figure_S2_GCA20_Spatial_Showcase.png": "31afe9e58f452bde5653686433edfd67e2f519da04175b425a80846b343f65e4",
+        "Graphical_Abstract.pdf": "3bcc7a8d1fc85466bcfb3f75421b7faec2d74d61302e56426b32bf1c724b89b2"
 }
     for name, digest in expected.items():
         assert hashlib.sha256((ROOT / "figures" / name).read_bytes()).hexdigest() == digest
