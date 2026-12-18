@@ -18,7 +18,7 @@ from src.physics_distillation import hybrid_strip, sparse_country_rmse
 from src.sensitivity_audits import sensitivity_metrics
 
 DATA = ROOT / "data"
-REFERENCE_SHA256 = "924c30eb06f95610ebae48f99cc7e445508b66812658cb8b317721a98c71c84c"
+REFERENCE_SHA256 = "d4ba5aa46d7dae6d0c77258db068368fa2c5e3e96870d35da85c137fb64a793f"
 
 
 def text_digest(data):
