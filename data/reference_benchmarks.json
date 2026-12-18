@@ -456,80 +456,89 @@
       118.4160444253031,
       1e-06
     ],
-    "v12_optA_gca3km_m1_typical": [
+    "calibration_gca3km_m1_typical": [
       1.3371028022576263,
       1e-06
     ],
-    "v12_optA_gca3km_affine_typical": [
+    "calibration_gca3km_affine_typical": [
       0.6401752184327799,
       1e-06
     ],
-    "v12_optA_gca3km_affine_max": [
+    "calibration_gca3km_affine_max": [
       10.496370137544972,
       1e-06
     ],
-    "v12_optA_gca3km_power_typical": [
+    "calibration_gca3km_power_typical": [
       1.0067368061158315,
       1e-06
     ],
-    "v12_optA_credo_power_bare_gt2_pct": [
+    "calibration_credo_power_bare_gt2_pct": [
       16.618288144603934,
       1e-06
     ],
-    "v12_optA_trop_4site_affine_rmse": [
+    "calibration_trop_4site_affine_rmse": [
       99.77505006917046,
       1e-06
     ],
-    "v12_optA_trop_4site_affine_poszero_pct": [
+    "calibration_trop_4site_affine_poszero_pct": [
       51.95,
       1e-06
     ],
-    "v12_optA_neon_uncal_rmse": [
+    "calibration_neon_uncal_rmse": [
       115.98284580436385,
       1e-06
     ],
-    "v12_optA_neon_affine_rmse": [
+    "calibration_neon_affine_rmse": [
       120.57398276158965,
       1e-06
     ]
   },
   "sha256": {
+    "calibration_review_bareground_10m.csv": "765099f2c1ab804ba71284b6d47678058b90a994cf6750599fc5ccddbe426001",
+    "calibration_review_biomass_conservation.csv": "83e6dc446affe1d8905fbc8e666ccec0a83b92c61ab0e1a90199a796a50de4e0",
+    "calibration_review_gca20_height.csv": "6de960b1e6aef54850861de6168c084786d1df1f737464456268aa0ca92db5fb",
+    "campaign_contrasts.csv": "374151bb789f9c2528b4258fd559d89966e4a0c0bf4620693397c551b94b43f0",
     "conformal_coverage.csv": "316a6b34ff882e0db0cab4bab1177032b1f3fc1c2338a3a8116bad977c074ae4",
     "cost_observations.csv": "1f5a9818708dbf80b93d60be0fd73b01589e7179c3fedc7419b7bc65250f4858",
+    "country_information.csv": "e1c58dfbdca862acea120193e37686473c154a1ce8ec268bd25dadaa4965d219",
     "five_continent_scaling.csv": "b84c512a1777eccafae09909710c9de39e21632d40a7f8d90474f0905daf3be1",
+    "frontier_biomass_strict_gates.csv": "bfc40781b7a86eb6f964108027251a954c0e484b9c35679171c0ecfdbbc9f49d",
+    "frontier_gca20_metric_temporal_gates.csv": "4b7b8db6a38835fee3c295464418bcd5eec74dc1cc645a67e3b6cf29060d6194",
+    "frontier_gca20_voronoi_geographic_cal.csv": "d6614c914e5646dd798e18b25094037a7717f058fe470bd5d600be6b4e791eab",
+    "gca20_across_site_summary.csv": "98274af3d72978871d27976a1385a9bb7a476cdc1958343ae22d3f9e006ccd5f",
+    "GCA20_BENCHMARK_SUMMARY.json": "110e4a734befbf830aff08fd3683ca625b4d1f612a610e2cb3031913dbc629af",
+    "gca20_cross_scale_metrics.csv": "d8eefe5abdf2c3bae33d123836c4e46a6776f7e75e207f5d92dbf82192e94870",
+    "gca20_cross_scale_p95_metrics.csv": "62ba38ee2335671318e991e9b06075ea38c1999fd3206d996a54b410fc66e2af",
+    "GCA20_FIREWALL_RECEIPT.json": "2ca028b327800dc5dbdccb8ed329605ec4ba2383245ba8292895ee1878c1b8fd",
+    "gca20_sparse_calibration.csv": "a16bfd37fe5f4c564d78ab4ab630573580543894396b18a4d78827c776a2ab61",
     "global_demography_biome_closure.csv": "192515bb88a996a0e93d353e599f6c8251d2a749384dead42847515363488641",
+    "group_coverage.csv": "db897977a6ea8e0566b4f1596cfbd3a0afaf73ba5fd720e321c481ac2e922966",
     "holdout_predictions.csv": "5dfc71736c278896c7f8a444a2c3241fa1bc31fab3af2ca68c26980b2c9ea7cc",
+    "isolated_domain_control.csv": "2e51261de1831ec0a7b735a383901672799550ce7963e3c5410f89515eb9684f",
     "laselva_horizon_metrics.csv": "8c7e9f09f569899d5e045228baafc3dc82400cfad94ca73f91d91f578c9e9474",
     "laselva_plot_years.csv": "04480e2ddc8f7703cf44a866705790915e30b3f56aed4075b3f53790e7a25896",
     "laselva_repeat_precision.csv": "6c829e3d30130ff4532f6b4d575215073c1fa831382a01c8400e0d2d6feb73cc",
     "mrv_14tech_216designs_matrix.csv": "cf570ece2cfdeb7cc58e7350c48643952d2080acd253155398c3b2b176bd2fcd",
+    "multiscale_aggregation_curves.csv": "2212535ba74d691c477e2d57204f75f54c752d268ee2ff3d34bf80e200d911e2",
+    "MULTISCALE_AGGREGATION_SUMMARY.json": "a88533ec25a27f69ee7471a00be2ddb71e41e27d99006d688e6d347b5e2ba4da",
+    "multiscale_error_decomposition.csv": "c6c1b8b307a9ccb85d69443c9cec4bdf41c0d00c6f846dcd5fc27c14ddf6b646",
+    "multiscale_mrv_pareto_grid.csv": "ac1c442f82478cff846b38e395fe302f49ef3182f395cf6070811c8c06f28ae7",
+    "multiscale_smallholder_pooling.csv": "5c3957151711cc8a59f7f72ed0e3a79ef5ee454cbfc9b78464e3ff0d3c3fb306",
+    "neon_wd_covariance_counterfactual.csv": "e60e6847f77a6ba2799cf25158ef91b226ee6809060de88f6edd382c570c7183",
     "pareto_dominance_bootstrap.csv": "8a7c23f320d41fa3be2ee78a73271ad7e54b231872e83db6c984ba0970559bbd",
-    "plantation_8yr_trajectories.csv": "3519d3b58479cb6f6eb4581e736d62301de3916af43d8cbf7c66172079a58f75",
+    "plantation_8yr_trajectories.csv": "4e04b8e889ca1158bb546a0d0870cf1e8a354fa4d5cee767857f0cb1f4340a83",
     "redd52_project_summary.csv": "ebfd9499680b37f7db61ca9950ab74775ed35f9ef9391a176cc7e94f2ab2c2ab",
     "redd52_regime_portfolio_summary.csv": "cf403a73717965f58cbeaed2948a5f27fa236b8155b26c5aba7301dc1e261755",
     "strip_predictions.csv": "abea575e2faca7c12bf14b2b14df553b25c7ae772d6b5d64cc7b513965c006a6",
+    "subtaskA_indomalaya_gate_424.csv": "313aa5c4d51de1ecfea80e76131849da2a0cf5df72e570d75de646323f71e597",
+    "subtaskA_region_regime_424.csv": "a4f9716ca87e46c80bc71184b63db42f26d0260dc32fca45d32ef64c7ceee2d3",
+    "subtaskA_unit_loso_424.csv": "c2f35bb3d06fef5912bce2119cb900793264132ca575e2b7e62b0f9e2829a5b5",
     "temporal_418_repeat_plots.csv": "cd1f3b8695558175359b53b8f1801ccd1c32abfaec152a04c736ac48a099cd45",
-    "transaction_mrv_costs_summary.csv": "7574ffb5a1d613389144a4462b59d8b175f63121078dac86b4097d1b62204c16",
-    "tropical_predictions.csv": "60e03ffe7d79c6d2042587cbff313836859fe8839a69d686e07ffbcbed690687",
-    "gca20_cross_scale_metrics.csv": "d8eefe5abdf2c3bae33d123836c4e46a6776f7e75e207f5d92dbf82192e94870",
-    "gca20_cross_scale_p95_metrics.csv": "62ba38ee2335671318e991e9b06075ea38c1999fd3206d996a54b410fc66e2af",
-    "gca20_across_site_summary.csv": "98274af3d72978871d27976a1385a9bb7a476cdc1958343ae22d3f9e006ccd5f",
-    "gca20_sparse_calibration.csv": "a16bfd37fe5f4c564d78ab4ab630573580543894396b18a4d78827c776a2ab61",
-    "GCA20_BENCHMARK_SUMMARY.json": "110e4a734befbf830aff08fd3683ca625b4d1f612a610e2cb3031913dbc629af",
-    "GCA20_FIREWALL_RECEIPT.json": "2ca028b327800dc5dbdccb8ed329605ec4ba2383245ba8292895ee1878c1b8fd",
-    "multiscale_aggregation_curves.csv": "2212535ba74d691c477e2d57204f75f54c752d268ee2ff3d34bf80e200d911e2",
-    "multiscale_error_decomposition.csv": "c6c1b8b307a9ccb85d69443c9cec4bdf41c0d00c6f846dcd5fc27c14ddf6b646",
-    "MULTISCALE_AGGREGATION_SUMMARY.json": "47df903c142c9037296c84daa037cc79a9e8ed2791396eec1df984766651c307",
-    "multiscale_mrv_pareto_grid.csv": "ac1c442f82478cff846b38e395fe302f49ef3182f395cf6070811c8c06f28ae7",
-    "multiscale_smallholder_pooling.csv": "5c3957151711cc8a59f7f72ed0e3a79ef5ee454cbfc9b78464e3ff0d3c3fb306",
-    "calibration_review_bareground_10m.csv": "765099f2c1ab804ba71284b6d47678058b90a994cf6750599fc5ccddbe426001",
-    "calibration_review_biomass_conservation.csv": "b6e43c61f333a8f02e860b0c785a6ee618b70987a3cc67b7b65cf8c9bdebeeef",
-    "calibration_review_gca20_height.csv": "6de960b1e6aef54850861de6168c084786d1df1f737464456268aa0ca92db5fb",
-    "frontier_biomass_strict_gates.csv": "bfc40781b7a86eb6f964108027251a954c0e484b9c35679171c0ecfdbbc9f49d",
-    "frontier_gca20_metric_temporal_gates.csv": "4b7b8db6a38835fee3c295464418bcd5eec74dc1cc645a67e3b6cf29060d6194",
-    "frontier_gca20_voronoi_geographic_cal.csv": "d6614c914e5646dd798e18b25094037a7717f058fe470bd5d600be6b4e791eab",
-    "neon_wd_covariance_counterfactual.csv": "263821b4a032bdd2a1a2ac427fd57b18e854cab4addfa68c10916fc9d7a63928",
     "trajectory_dedup_metrics.csv": "6a51d5201c9cf54ee45b47819703079ba82e4dc2f80ab3fc18866e75e7ec545a",
-    "tropical_k4_new_site_audit.csv": "c3d22ef61e0c4c08a9ca466148acdd28c3d24e3c3c86891b9f99479298786976"
+    "trajectory_keys.csv": "2b1e2e2b1c34b39882520101566f290c99e0686098eabbf6bd728d8b30ba5dc9",
+    "transaction_mrv_costs_summary.csv": "7574ffb5a1d613389144a4462b59d8b175f63121078dac86b4097d1b62204c16",
+    "tropical_k4_new_site_audit.csv": "c3d22ef61e0c4c08a9ca466148acdd28c3d24e3c3c86891b9f99479298786976",
+    "tropical_predictions.csv": "60e03ffe7d79c6d2042587cbff313836859fe8839a69d686e07ffbcbed690687",
+    "v1_4_0_audit_addendum.json": "0b781197d2a88fb3ec75801417b87fed5ed4781b999f556854ddad1210a0ba68"
   }
 }

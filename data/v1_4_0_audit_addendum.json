@@ -1,0 +1,335 @@
+{
+  "version": "1.4.0",
+  "natural": {
+    "strict_height_n": 0,
+    "strict_n": 66,
+    "fos": {
+      "n": 455,
+      "raw_rows": 455,
+      "nonmissing": 452,
+      "same_wd": 452,
+      "same_agb": 455,
+      "distinct": 295,
+      "by_realm": {
+        "Afrotropics": 137,
+        "IndoMalaya_Asia": 9,
+        "Neotropics": 210
+      }
+    },
+    "trait": {
+      "rmse": 118.55075714509768,
+      "country_floor": 73.54088655479694,
+      "bias": -39.73792745997543,
+      "n": 571.0,
+      "zero": 116.36639639084576,
+      "k4": 107.66499966883967,
+      "mae": 80.01815331683164,
+      "fresh_n": 323.145,
+      "fresh_zero": 111.7263146618122,
+      "fresh_k4": 106.40234908761562,
+      "shared_pct": 43.40718038528896,
+      "independent_n": 113.25,
+      "independent_k4": 89.66824239363805,
+      "fresh_coord_overlap": 0.445,
+      "coord_overlap": 0.495,
+      "independent_zero": 88.83674808916861,
+      "coord_clean_fresh": 106.2752508915537,
+      "matched_ref_mae": 85.89400798751173,
+      "matched_zero_mae": 85.89400798751173,
+      "draws_with_coord_leak": 81,
+      "draws_with_any_coord_overlap": 86,
+      "k4_sd": 6.1959350392943175
+    },
+    "eo": {
+      "rmse": 134.87917473880344,
+      "country_floor": 90.82824340603328,
+      "bias": -61.063509573433706,
+      "n": 571.0,
+      "zero": 132.41902637942943,
+      "k4": 115.92505327571007,
+      "mae": 86.82902520758377,
+      "fresh_n": 323.145,
+      "fresh_zero": 126.0056835274494,
+      "fresh_k4": 117.60407386097762,
+      "shared_pct": 43.40718038528896,
+      "independent_n": 113.25,
+      "independent_k4": 98.95903089332697,
+      "fresh_coord_overlap": 0.445,
+      "coord_overlap": 0.495,
+      "independent_zero": 91.97888438421677,
+      "coord_clean_fresh": 117.49761917646236,
+      "matched_ref_mae": 96.54745343554072,
+      "matched_zero_mae": 96.54745343554072,
+      "draws_with_coord_leak": 81,
+      "draws_with_any_coord_overlap": 86,
+      "k4_sd": 6.943617922362128
+    },
+    "fos_constant": {
+      "rmse": 127.70363187337217,
+      "country_floor": 82.2319670117589,
+      "bias": -40.111924541283415,
+      "n": 571.0,
+      "zero": 125.18609112261848,
+      "k4": 112.40463425979323,
+      "mae": 83.86723074259524,
+      "fresh_n": 323.145,
+      "fresh_zero": 122.49703495513845,
+      "fresh_k4": 112.88391703154586,
+      "shared_pct": 43.40718038528896,
+      "independent_n": 113.25,
+      "independent_k4": 93.17087276471753,
+      "fresh_coord_overlap": 0.445,
+      "coord_overlap": 0.495,
+      "independent_zero": 94.01008706076718,
+      "coord_clean_fresh": 112.764231231711,
+      "matched_ref_mae": 92.96314119943368,
+      "matched_zero_mae": 92.96314119943368,
+      "draws_with_coord_leak": 81,
+      "draws_with_any_coord_overlap": 86,
+      "k4_sd": 6.305169975652721
+    },
+    "shallow": {
+      "Afrotropics": {
+        "n": 158.0,
+        "zero": 121.83292833814725,
+        "k4": 118.83483737308296,
+        "mae": 87.36203763161043,
+        "fresh_n": 112.035,
+        "fresh_zero": 122.47533130810329,
+        "fresh_k4": 120.2471763346057,
+        "shared_pct": 29.091772151898734,
+        "independent_n": 12.56,
+        "independent_k4": 107.17285095370359,
+        "fresh_coord_overlap": 0.0,
+        "coord_overlap": 0.0,
+        "independent_zero": 92.87153910213013,
+        "coord_clean_fresh": 120.2471763346057,
+        "matched_ref_mae": 114.22852943831356,
+        "matched_zero_mae": 87.00738603049673,
+        "draws_with_coord_leak": 0,
+        "draws_with_any_coord_overlap": 0,
+        "k4_sd": 8.876667332264013,
+        "matched_M2_net_full_cost": 1382.7476264065515,
+        "matched_M4_increment": -24.33548777757837,
+        "full_m2_mae": 114.52083991915835,
+        "voI": 1397.8600782662272
+      },
+      "IndoMalaya_Asia": {
+        "n": 171.0,
+        "zero": 128.01454613269615,
+        "k4": 125.1787416925792,
+        "mae": 96.83600768378587,
+        "fresh_n": 12.32,
+        "fresh_zero": 149.30578933273662,
+        "fresh_k4": 160.3613357007655,
+        "shared_pct": 92.7953216374269,
+        "independent_n": 8.68,
+        "independent_k4": 165.58294020111904,
+        "fresh_coord_overlap": 0.0,
+        "coord_overlap": 0.0,
+        "independent_zero": 161.1474597758166,
+        "coord_clean_fresh": 160.3613357007655,
+        "matched_ref_mae": 121.36886693419386,
+        "matched_zero_mae": 96.13429129978604,
+        "draws_with_coord_leak": 0,
+        "draws_with_any_coord_overlap": 0,
+        "k4_sd": 20.709257872033213,
+        "matched_M2_net_full_cost": 1262.0988232460934,
+        "matched_M4_increment": -42.278737052790866,
+        "full_m2_mae": 121.09748648224314,
+        "voI": 1248.0684538802411
+      },
+      "Neotropics": {
+        "n": 242.0,
+        "zero": 151.6362702115239,
+        "k4": 96.45703643943497,
+        "mae": 73.6558154121699,
+        "fresh_n": 197.195,
+        "fresh_zero": 138.4767526739199,
+        "fresh_k4": 96.63580247998262,
+        "shared_pct": 18.514462809917354,
+        "independent_n": 91.73,
+        "independent_k4": 93.91813630781242,
+        "fresh_coord_overlap": 0.405,
+        "coord_overlap": 0.49,
+        "independent_zero": 99.35468202096807,
+        "coord_clean_fresh": 96.20397261694598,
+        "matched_ref_mae": 144.37088298291326,
+        "matched_zero_mae": 115.25465804563105,
+        "draws_with_coord_leak": 75,
+        "draws_with_any_coord_overlap": 82,
+        "k4_sd": 7.345699372799565,
+        "matched_M2_net_full_cost": 3649.7189934074318,
+        "matched_M4_increment": 2144.6601641499415,
+        "full_m2_mae": 147.6761241110248,
+        "voI": 3820.599959730798
+      },
+      "all": {
+        "n": 571.0,
+        "zero": 136.98983668549093,
+        "k4": 112.23128302894256,
+        "mae": 83.98081096930706,
+        "fresh_n": 321.865,
+        "fresh_zero": 134.05700957961403,
+        "fresh_k4": 109.6902544186333,
+        "shared_pct": 43.63134851138353,
+        "independent_n": 111.355,
+        "independent_k4": 104.21405601001229,
+        "fresh_coord_overlap": 0.47,
+        "coord_overlap": 0.52,
+        "independent_zero": 107.63612941419426,
+        "coord_clean_fresh": 109.44432340599418,
+        "matched_ref_mae": 101.68535939074309,
+        "matched_zero_mae": 101.68535939074309,
+        "draws_with_coord_leak": 83,
+        "draws_with_any_coord_overlap": 88,
+        "k4_sd": 7.616146568318885
+      }
+    },
+    "m2": {
+      "SH": [
+        174.36789119273047,
+        -113.69166040673487,
+        -41.39352754757154
+      ],
+      "DE": [
+        175.88602561296256,
+        -113.07507921025383,
+        -41.169039043748604
+      ]
+    },
+    "cohort": {
+      "China": 162,
+      "French Guiana": 74,
+      "Cameroon": 68,
+      "Peru": 64,
+      "Brazil": 58,
+      "Bolivia": 54,
+      "Gabon": 42,
+      "Liberia": 32,
+      "Ghana": 20,
+      "Malaysia": 17,
+      "Congo, Democratic republic": 16,
+      "Guyana": 12,
+      "Taiwan": 4,
+      "Panama": 3,
+      "Myanmar": 3,
+      "Philippines": 2,
+      "Thailand": 2,
+      "Papua New Guinea": 1,
+      "Sri Lanka": 1,
+      "India": 1,
+      "Vietnam": 1
+    }
+  },
+  "floors": {
+    "EO_ZeroShot0": 87.72680554709001,
+    "EO_ZeroShot4": 55.338889109267015,
+    "TraitPrior0": 70.53821699133279,
+    "TraitPrior4": 51.63858087018411,
+    "EO_ZeroShot_pct": -36.91906508602756,
+    "TraitPrior_pct": -26.79347016025502
+  },
+  "proxy_MtCO2e": {
+    "model_change": 18.580491314996564,
+    "within_model_four_plots": 26.32572043649774,
+    "joint_contrast": 44.906211751494304
+  },
+  "units": {
+    "units": 125,
+    "eligible": 57,
+    "n": 82,
+    "strict": 0,
+    "alt_admitted": [
+      27,
+      28,
+      30,
+      31
+    ],
+    "all_range": [
+      0.0,
+      100.0
+    ],
+    "deep_range": {
+      "Afrotropics": {
+        "min": 73.33333333333333,
+        "max": 86.66666666666667
+      },
+      "Indo-Malaya": {
+        "min": 44.44444444444444,
+        "max": 82.22222222222221
+      },
+      "NEON": {
+        "min": 96.7741935483871,
+        "max": 100.0
+      },
+      "Neotropics": {
+        "min": 91.17647058823529,
+        "max": 100.0
+      }
+    },
+    "deep_delta": {
+      "Afrotropics": {
+        "min": 6.152408854936539,
+        "max": 16.07169507133429
+      },
+      "Indo-Malaya": {
+        "min": -0.0037101075595842303,
+        "max": 15.316170368559114
+      },
+      "NEON": {
+        "min": 7.215019378017715,
+        "max": 28.702510685893827
+      },
+      "Neotropics": {
+        "min": 17.318230478905022,
+        "max": 41.25473400623959
+      }
+    },
+    "anova_all": [
+      217,
+      45,
+      290.22999608814905
+    ],
+    "anova_natural": [
+      194,
+      25,
+      0.4217667293437828
+    ],
+    "china": 157,
+    "china_row": [
+      4471
+    ],
+    "min_gate": 1.9543554380022696,
+    "gap_dtype": "bool"
+  },
+  "unit_methods": {
+    "inputs": "Frozen plot predictions aligned by plotID. Strict exclusion applies to recalibration and interval scoring. The underlying upstream prediction models were not refit.",
+    "audit": "Raw siteID, natural plots, four plots per country with n >= 6. New-site errors omit validation plots sharing raw calibration sites. Average 200 per-draw RMSEs, preserving k and realm RNG order.",
+    "design": "Independent seed-42 replay for each population and model. Split NEON forest_type (nlcdClass fallback) by canopy p95 ranks, slope, elevation or prediction if tied at group level. Tropical natural/managed by age when both classes occur, then elevation, slope or prediction ranks. Age 999 flags old growth in mature, other >=60 mature, <60 young, missing unavailable. Bisect largest groups to four. Ties use prediction then plotID. One draw per stratum. Accessible uses four lowest slope, elevation then plotID, a terrain proxy only.",
+    "cohorts": "All-unit tests include all plots. Each matched cohort reuses the identical draw-specific withheld indices for local, zero and transfer. Compare each local treatment to its own paired baseline. Accessible sampling is deterministic. Small units only enter all-unit tests.",
+    "calibration": "c=clip(exp(mean(log(y/p))),0.35,3). Pooled mode draws four distinct other plots uniformly. Single mode selects one uniform other unit with at least four plots then four distinct plots. The same draws serve direct and both EB priors. EB uses w=tau2/(tau2+sigma2/4), log c before clipping = w*mean(log(y/p))+(1-w)*prior. Priors are training mean or zero. Unit training diagnostics also shown for paired direct draws. Inactive diagnostics are zero.",
+    "intervals": "Split conformal plot scores use rank ceil(0.9*(m+1)) among other-unit errors only. Half-widths are quantile(abs(y-p_adj)) and p_adj_test*quantile(abs(y-p_adj)/p_adj). Report empirical coverage and median widths. Zero uses all other plots. For transfer each draw reserves random non-donor units for scores (target quarter of other units, at least nine plots), protecting two fit units and replication when available. EB excludes score units and target. Local designs use independently withheld errors from other eligible units under that design. When only eight Danum validation plots remain, include other small units at zero-shot as indicated by pi_small_unit_supplement. This mixed reference is a sensitivity estimate. Cluster dependence and shifts preclude a guaranteed 90% new-unit coverage claim.",
+    "statistics": "Pool plot-draw errors for RMSE and other metrics. Bias is prediction minus observed. Relative bias is 100*sum(error)/sum(y). R2=1-SSE/SST. Constant targets use finite score 1 for exact prediction else 0, flagged r2_defined=false. Unit changes compare pooled draw RMSE to matched zero-shot. Negative share weights units equally. Quantiles are linear.",
+    "variance": "Unbalanced one-way MoM with plot-weighted mu. sigma2=SSW/(N-G). tau2_raw=(SSB-(G-1)*sigma2)/(N-sum(n_u^2)/N). Constrain tau2 at zero for ratios and EB. ICC=tau2/(tau2+sigma2). R_nt=(tau2_delta+sigma2_delta/4)/max(mu_delta^2,1e-9). R_nt>1 flags excess expected squared log bias for independent single-donor unshrunk transfer before clipping. It is a screening statistic for mixed donors and EB. WD is measured CWM on NEON and a prior in tropical data. Parent-region WD contrast is managed including rubber minus natural, plus strict plantation minus natural. NEON has no management contrast and uses a flagged zero placeholder.",
+    "gate": "Require all-unit delta RMSE <=0, unit deterioration <=35%, and conservative R_nt <=1 or separated EB with fixed-weight risk ratio <=1. EB always requires identifiable training variance. strict_R_nt_decision excludes the EB alternative. Natural-only and separately fitted natural/managed are eligible for the EB branch. No NEON forest-type-specific EB fit. Report strict worst and p90 bounds separately. Separated EB reuses natural-only folds and fits managed folds independently including rubber. Use the larger stratum R_nt for C3. Aggregate ANOVA columns describe the full evaluated population. Holding out rubber leaves singleton managed donors only. Fall back to zero-shot and block that strategy. Unit-level eb_supported is relevant only to EB.",
+    "EB_screen": "Operational sensitivity choice for criterion 3. ICC implies w=4*ICC/(1+3*ICC). For realized pre-clip log correction coefficients a_i (donor w/4 plus training prior (1-w)/N_tr per fit plot if applicable), approximate risk relative to zero correction as [tau2*sum_g(sum_in_g a_i)^2 + sigma2*sum_i a_i^2 + mu^2*(1-sum_i a_i)^2]/max(mu^2,1e-9). Uses full-stratum moments for post-fit screening only. Average draws and units equally, then take worst stratum. Ignores weight estimation dependence and clipping. Single-unit direct transfer recovers R_nt. A zero donor weight means prior-only prediction or no change under a zero prior. Admission does not establish benefit from four new plots.",
+    "decomposition": "First five Indo groups partition all plots. Last three overlap as subtotals. Excluding-China rows omit China from evaluation only. Donor percentages are realized plot shares over draws, weighted by target plot counts."
+  },
+  "coverage": {
+    "hits": 723,
+    "macro": 0.8627963195426289,
+    "min": 0.2962962962962963,
+    "max": 1.0,
+    "min_group": "D04"
+  },
+  "projects": {
+    "signed_mt": 73.6559081835651,
+    "positive_mt": 90.91156644474994,
+    "npos": 38,
+    "neg_mt": -17.255658261184816,
+    "below05": 25,
+    "largest_pct": 21.590964085519406,
+    "top5_pct": 53.05582160139668
+  }
+}
