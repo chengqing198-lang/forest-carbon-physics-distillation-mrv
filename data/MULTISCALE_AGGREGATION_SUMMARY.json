@@ -27,23 +27,23 @@
   ],
   "input_sha256_unchanged": {
     "neon_multimodal_master.csv": "cf80b11863ad2d12d0ecc48433f1a4fe8faa90dbbbe1ef63632b393ce13e22be",
-    "exp1a_neon_multimodal_master.csv": "04c3205e9634d305a766a5ba10389473d16266ffdd504bda5791907c770aea2c",
-    "exp1a_plot_oof_predictions.csv": "e91c4795deb1546190b716b39d9bfccf1acfcb6b8b79b573b335c18eb1a9a50d",
-    "exp1b_plot_oof_predictions.csv": "fba194f5484b690b8d37355b6842e48929e2edd43dcc44e1781f4a7c664c2711",
-    "EXP1D_COST_PROVENANCE.json": "c586d4fef46a4e10849dc0531398ac8bd0fb819e911e7b6409610a098e0be3ff",
-    "exp1d_pareto_frontier_all_prices.csv": "9a81a17e0e2f736c5dc5f36041f185b36dc74a3311d92c15466201cfa5095a62",
-    "exp1d_run_voi_pareto_and_decision_law.py": "71081e7cae8656ad5c5a42ef1c2df2a3d333789a174169c415e252cb0ebbcaec",
-    "exp1e_dual_closed_loop_gee_master.csv": "c0a6093ee9254a78cf45960736e21b19ad41cb60e4742219fa30ec8f696d772a",
+    "Continental_neon_multimodal_master.csv": "04c3205e9634d305a766a5ba10389473d16266ffdd504bda5791907c770aea2c",
+    "Continental_plot_oof_predictions.csv": "e91c4795deb1546190b716b39d9bfccf1acfcb6b8b79b573b335c18eb1a9a50d",
+    "Distilled_plot_oof_predictions.csv": "fba194f5484b690b8d37355b6842e48929e2edd43dcc44e1781f4a7c664c2711",
+    "Costs_COST_PROVENANCE.json": "c586d4fef46a4e10849dc0531398ac8bd0fb819e911e7b6409610a098e0be3ff",
+    "Costs_pareto_frontier_all_prices.csv": "9a81a17e0e2f736c5dc5f36041f185b36dc74a3311d92c15466201cfa5095a62",
+    "Costs_run_voi_pareto_and_decision_law.py": "71081e7cae8656ad5c5a42ef1c2df2a3d333789a174169c415e252cb0ebbcaec",
+    "Tropical_dual_closed_loop_gee_master.csv": "c0a6093ee9254a78cf45960736e21b19ad41cb60e4742219fa30ec8f696d772a",
     "compute_mrv_technology_pareto.py": "adfe60aab4f490360a70e9743f9145ac7620e7fc6f2964c5de88a1dbb247992d",
     "mrv_technology_cost_certainty_matrix.csv": "c655b6f9ad4a3d50492f52abfdd187fc9e8e631642ad19240b5e722ea8f4e666",
-    "exp1e_250k_pantropical_predictions.csv": "1c34b5c4670f193fb3bb38950bae18682014d20cbace3eae98b47284814bfb26",
+    "Tropical_250k_pantropical_predictions.csv": "1c34b5c4670f193fb3bb38950bae18682014d20cbace3eae98b47284814bfb26",
     "global_250k_unlabeled_lidar_master.npz": "740d3028d5f580487f2a8f773fb8205819091bc0fd67d2b86eb32858bcd904c1",
     "lodo16_oof_predictions.csv": "11869d02125872c5a6a484d16af75bf060e197e096d364de0824dcc81a9b72e6",
     "loso31_oof_predictions.csv": "328f5aa10bd650f4c226353fd703ef8c885405368ef284790f1f9767f497169e",
     "loso31_uncertainty_and_conformal.csv": "8767cb5f17d14d5a7a335b59e591148e311efaf3f0cde91fd38422cd4c3c68d9",
     "RESULTS_SUMMARY.json": "d2e049a7d8654d91093518963e19b65c7cf129853ee9be7369a2890d50504bad",
-    "exp5c_global575_project_size_distribution.csv": "54a7a838d50240292ee1eff9b2fadfab6cdc30e651f3ce348d24d34caa487bc7",
-    "exp5c_redd52_project_level.csv": "6dbf896d8ed6a062f4550f02ad18253f8d7e35b2fe04af8cc5e61d3421df145c"
+    "Projects_global575_project_size_distribution.csv": "54a7a838d50240292ee1eff9b2fadfab6cdc30e651f3ce348d24d34caa487bc7",
+    "Projects_redd52_project_level.csv": "6dbf896d8ed6a062f4550f02ad18253f8d7e35b2fe04af8cc5e61d3421df145c"
   },
   "inputs": {
     "CohortA_Pantropical_Natural": {
@@ -117,7 +117,7 @@
         "GEDI_L2AB_PowerBeam_Harmonized": 49902,
         "NEON_1m_ALS_Expanded": 45347,
         "NEON_1m_ALS_Tier1C": 31671,
-        "NEON_1m_ALS_Exp1B_Frozen": 24800
+        "NEON_1m_ALS_Distilled_Frozen": 24800
       },
       "site_realm_groups": 107,
       "duplicate_coordinate_rows_beyond_first": 0,

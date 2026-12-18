@@ -26,15 +26,15 @@ NEON-31,804,Naive_Raw64D,"31 shared Sentinel features, held-site volume predicti
 NEON-31,804,OrthoEmbed_VectorCF,measured ALS,log_AGB_RMSE,0.62097108881410334
 NEON-31,804,OrthoEmbed_VectorCF,"31 shared Sentinel features, held-site volume prediction",log_AGB_RMSE,0.88625098783659928
 NEON-31,804,M4c_SemiSup_PureS,frozen 1B satellite-only,log_AGB_RMSE,0.70749087338115135
-Exp1E QC,707,Naive_Raw64D,"held tile, tropical training labels",log_AGB_RMSE,0.52044814128112193
-Exp1E QC,707,Naive_Raw64D,"held tile, tropical training labels",strict_minus_natural_log_bias,-0.15083871147992106
-Exp1E QC,707,Naive_Raw64D,"held tile, tropical training labels",managed_minus_natural_log_bias,-0.12445664770638629
-Exp1E QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",log_AGB_RMSE,0.65855124816388588
-Exp1E QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",strict_minus_natural_log_bias,0.12534191407306527
-Exp1E QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",managed_minus_natural_log_bias,0.14889404306851955
-Exp1E QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,log_AGB_RMSE,0.64218571306272187
-Exp1E QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,strict_minus_natural_log_bias,0.0075599648021318355
-Exp1E QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,managed_minus_natural_log_bias,0.033230566822532059
-Exp1E QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,log_AGB_RMSE,0.56734034174489389
-Exp1E QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,strict_minus_natural_log_bias,-0.049668170251035697
-Exp1E QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,managed_minus_natural_log_bias,-0.026270446296041243
+Tropical QC,707,Naive_Raw64D,"held tile, tropical training labels",log_AGB_RMSE,0.52044814128112193
+Tropical QC,707,Naive_Raw64D,"held tile, tropical training labels",strict_minus_natural_log_bias,-0.15083871147992106
+Tropical QC,707,Naive_Raw64D,"held tile, tropical training labels",managed_minus_natural_log_bias,-0.12445664770638629
+Tropical QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",log_AGB_RMSE,0.65855124816388588
+Tropical QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",strict_minus_natural_log_bias,0.12534191407306527
+Tropical QC,707,OrthoEmbed_VectorCF,"held tile, tropical training labels",managed_minus_natural_log_bias,0.14889404306851955
+Tropical QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,log_AGB_RMSE,0.64218571306272187
+Tropical QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,strict_minus_natural_log_bias,0.0075599648021318355
+Tropical QC,707,M4_Physics_SemiSup_TraitPrior,frozen transfer,managed_minus_natural_log_bias,0.033230566822532059
+Tropical QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,log_AGB_RMSE,0.56734034174489389
+Tropical QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,strict_minus_natural_log_bias,-0.049668170251035697
+Tropical QC,707,Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior,frozen transfer,managed_minus_natural_log_bias,-0.026270446296041243
