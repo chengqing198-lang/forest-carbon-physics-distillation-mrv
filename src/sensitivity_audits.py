@@ -89,7 +89,7 @@ def sensitivity_metrics(
     out["v12_neon_joint650_deep_rmse"] = float(r_neon650["value"])
     out["v12_trop_joint59_deep_rmse"] = float(r_trop59["value"])
 
-    # 5. Calibration functional-form review (GCA20 3 km lo->hi, Credo 10 m bare ground, Exp1E strict 4-site & NEON k=4)
+    # 5. Calibration functional-form review (GCA20 3 km lo->hi, Credo 10 m bare ground, Tropical strict 4-site & NEON k=4)
     r_h_m1 = _one(
         cal_height,
         level="site_median",
@@ -120,10 +120,10 @@ def sensitivity_metrics(
         variant="LOLO",
         stratum="all",
     )
-    out["v12_optA_gca3km_m1_typical"] = float(r_h_m1["median_RMSE"])
-    out["v12_optA_gca3km_affine_typical"] = float(r_h_aff["median_RMSE"])
-    out["v12_optA_gca3km_affine_max"] = float(r_h_aff["absolute_max_RMSE"])
-    out["v12_optA_gca3km_power_typical"] = float(r_h_pow["median_RMSE"])
+    out["calibration_gca3km_m1_typical"] = float(r_h_m1["median_RMSE"])
+    out["calibration_gca3km_affine_typical"] = float(r_h_aff["median_RMSE"])
+    out["calibration_gca3km_affine_max"] = float(r_h_aff["absolute_max_RMSE"])
+    out["calibration_gca3km_power_typical"] = float(r_h_pow["median_RMSE"])
 
     r_bare_pow = _one(
         cal_bare,
@@ -133,11 +133,11 @@ def sensitivity_metrics(
         estimator="M4_PowerLaw_LogShrink",
         variant="fixed",
     )
-    out["v12_optA_credo_power_bare_gt2_pct"] = float(r_bare_pow["bare_above2_pct"])
+    out["calibration_credo_power_bare_gt2_pct"] = float(r_bare_pow["bare_above2_pct"])
 
     r_bio_aff = _one(
         cal_bio,
-        dataset="Exp1E",
+        dataset="Tropical",
         region="All Natural",
         split="four_sites_unseen",
         model="Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior",
@@ -146,7 +146,7 @@ def sensitivity_metrics(
         variant="variance_scaled",
     )
     bio_aff_groups = cal_bio[
-        (cal_bio["dataset"] == "Exp1E")
+        (cal_bio["dataset"] == "Tropical")
         & (cal_bio["region"] == "All Natural")
         & (cal_bio["split"] == "four_sites_unseen")
         & (cal_bio["model"] == "Scale_250k_5Realm_Deep_Physics_5Seed_Ensemble_TraitPrior")
@@ -176,8 +176,8 @@ def sensitivity_metrics(
         estimator="M3_RidgeAffine_Raw",
         variant="variance_scaled",
     )
-    out["v12_optA_trop_4site_affine_rmse"] = float(r_bio_aff["mean_RMSE"])
-    out["v12_optA_trop_4site_affine_poszero_pct"] = float(bio_aff_groups["positive_at_zero_draw_pct"].mean())
-    out["v12_optA_neon_uncal_rmse"] = float(r_neon_m0["mean_RMSE"])
-    out["v12_optA_neon_affine_rmse"] = float(r_neon_aff["mean_RMSE"])
+    out["calibration_trop_4site_affine_rmse"] = float(r_bio_aff["mean_RMSE"])
+    out["calibration_trop_4site_affine_poszero_pct"] = float(bio_aff_groups["positive_at_zero_draw_pct"].mean())
+    out["calibration_neon_uncal_rmse"] = float(r_neon_m0["mean_RMSE"])
+    out["calibration_neon_affine_rmse"] = float(r_neon_aff["mean_RMSE"])
     return out
