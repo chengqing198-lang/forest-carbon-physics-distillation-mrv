@@ -1,0 +1,11 @@
+{
+  "02fa5a0553aff88d0ab802e392f6540f31c5a1c394fe9985e0a9241af36183ed": "calibration_gca3km_m1_typical",
+  "736dec700c5aceca41d3dee1c02ac6e1909621087dee7730d04b412f168e4570": "calibration_gca3km_affine_typical",
+  "d5230af093035c828a9c65ff74366f5b3792459334fff6d7c9c80a9992bbb71c": "calibration_gca3km_affine_max",
+  "4fd994e4b60ff8b0be4f6a22fac86950a19c9333693fe56ce057cc334763817f": "calibration_gca3km_power_typical",
+  "57e9363c8541d9c09a461b1a9ebdcc9cc15d4caf73520e6c85a6aad6a633c4b7": "calibration_credo_power_bare_gt2_pct",
+  "041ba5d3bccce44930f2455273ee6c497730d9f32c79bc13ab1a436889f158cc": "calibration_trop_4site_affine_rmse",
+  "63b26a9fe280bcc4be50d7a2c3132bb3f3357a4ee053d27ca718725369447432": "calibration_trop_4site_affine_poszero_pct",
+  "8dfb2844690ef57779f5a704be30150453c45b28ff5837de8201054d2089f051": "calibration_neon_uncal_rmse",
+  "0b22fd8e50acd3efddb361738b383e706f581a1d1bd0d9173c06229be86ea736": "calibration_neon_affine_rmse"
+}

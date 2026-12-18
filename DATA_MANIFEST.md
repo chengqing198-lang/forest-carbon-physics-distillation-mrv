@@ -1,8 +1,8 @@
 # Replication data manifest
 
-**v1.3.0 · 2026-12-07** · Chenchen Wang
+**v1.4.0 · 2026-12-18** · Chenchen Wang
 
-The default verifier uses 37 data inputs. `data/reference_benchmarks.json` records their SHA-256 digests after CRLF-to-LF normalization and the numerical tolerance for each reported result. All canopy heights are in metres. Biomass is in Mg of dry aboveground biomass per hectare.
+The default verifier uses 46 data inputs. `data/reference_benchmarks.json` records their SHA-256 digests after CRLF-to-LF normalization and the numerical tolerance for each reported result. All canopy heights are in metres. Biomass is in Mg of dry aboveground biomass per hectare.
 
 ## GCA20 canopy transfer
 
@@ -15,7 +15,7 @@ The default verifier uses 37 data inputs. `data/reference_benchmarks.json` recor
 | `GCA20_BENCHMARK_SUMMARY.json` | Cohort membership, within-site and across-site results, support checks, external baseline exclusion and 95 aggregated Voronoi comparisons. |
 | `GCA20_FIREWALL_RECEIPT.json` | Training exclusions and nearest retained great-circle distances by landscape and population. The spherical radius was 6,371,008.8 m. The 15 km rule retained 234,442 of 239,189 lidar cells and 756 of 804 NEON plots. |
 
-The European transfer group comprises BavarianForest, Hoydedata, Sila and LaGomera under the atlas grouping used in the analysis. Within-landscape R², across-landscape squared correlation and 95th-percentile canopy height have separate columns or tables.
+The European transfer group comprises BavarianForest, Hoydedata, Sila and LaGomera under the atlas grouping used in the analysis. Within-landscape cor², across-landscape squared correlation and 95th-percentile canopy height have separate columns or tables.
 
 ### Provenance of the full 1 km Voronoi comparison
 
@@ -43,7 +43,7 @@ python scripts/run_benchmark_verification.py --voronoi-csv gca20_voronoi1km_metr
 
 At 100,000 ha the false-precision ratio compares covariance-aware modeled RMSE with the standard error obtained from independent nominal cells. The matched floor comparison scores 571 disjoint tropical targets per draw or 680 disjoint NEON targets under domain holdout. The 187,972,999 height pairs measure spatial structure in observed canopy height. Biomass error curves use separate residual covariance fits.
 
-The eight new CSVs and both GCA20 receipts preserve the audited file bytes. The Pareto grid and pooling CSV use release filenames. In the public multiscale JSON, source digests use short identifiers, sensor and method labels omit internal workflow names, and publication-planning text is replaced by the limits on spatial and pooling inference. Numerical records and all 18 source digest values are preserved. The original audited summary has SHA-256 `fb095a6ab7e513b15fbd1eb6656aa0ea4af6f8a9e41e0a97a32c3a201fdb6eae`. The public copy has SHA-256 `bb8823ddfbe73f1ede424ca76d97dfe749f4485c2f16d300f98a9547d4fbdac6`.
+The normalized input digests in reference_benchmarks.json identify these exports. Source digests describe upstream records separately.
 
 ## Previously released inputs
 
@@ -57,16 +57,32 @@ The eight new CSVs and both GCA20 receipts preserve the audited file bytes. The 
 The code and tests use the MIT license. Author-created tables, figures and documentation use CC BY 4.0. Source datasets retain their providers’ terms. Identifiers and access conditions for the earlier inputs are listed separately. [Data sources](DATA_SOURCES.md) · [License](LICENSE)
 
 
-## v1.2.1 remediation, dual-strict frontier and calibration functional-form sensitivity tables
+## Geographic exclusions and calibration functional-form sensitivity tables
 
 | File in `data/` | Contents |
 |---|---|
 | `trajectory_dedup_metrics.csv` | Deduplicated single-China 8-year trajectory metrics (`N = 708` total, `637` natural, `71` managed, `17` young). |
 | `neon_wd_covariance_counterfactual.csv` | NEON-31 between-site vs within-site wood-density covariance decomposition (`98.43%` between sites) and satellite-only EO counterfactuals. |
-| `tropical_k4_new_site_audit.csv` | Pan-tropical four-plot country calibration paired with unseen-site assessment (`107.665` vs `106.402 Mg ha⁻¹`). |
+| `tropical_k4_new_site_audit.csv` | Pan-tropical four-plot country calibration paired with unrepresented site IDs (`107.665` vs `106.402 Mg ha⁻¹`). |
 | `frontier_gca20_metric_temporal_gates.csv` | Contemporaneous high-pulse (`n = 14`) canopy-height metrics (`cor²`, strict predictive `R²`, bias share) and all-20 cross-scale predictive `R²`. |
 | `frontier_gca20_voronoi_geographic_cal.csv` | Common-support 1 km Voronoi cells (`n = 789`, 19 landscapes) and 2 km / 3 km geographic half-split four-cell calibration. |
 | `frontier_biomass_strict_gates.csv` | Joint measurement-gated NEON (`n = 650`) and pan-tropical (`n = 59`) biomass audits, strict four-distinct-site `k = 4` transfer, and repeat-plot opening-density alignment. |
 | `calibration_review_gca20_height.csv` | 1 km height comparison of pure multiplicative (`M1`), LOLO ridge-shrunk affine, and unit-invariant zero-preserving power-law calibrators (plus metre-to-centimetre unit drift). |
 | `calibration_review_bareground_10m.csv` | 10 m showcase pixel bare-ground (`ALS < 0.5 m`) false-tree inflation audit across six calibrators and 36 model-direction cases. |
-| `calibration_review_biomass_conservation.csv` | Cross-task biomass calibration (`Exp1E` plot-draw & strict four-site unseen; `NEON-31` `k = 4`) quantifying zero-stock conservation (`51.95%` affine violation) and NEON degradation. |
+| `calibration_review_biomass_conservation.csv` | Cross-task biomass calibration (`Tropical` plot-draw & strict four-site unseen; `NEON-31` `k = 4`) quantifying zero-stock conservation (`51.95%` affine violation) and NEON degradation. |
+
+## Matched analyses in v1.4.0
+
+| File | Variables and interpretation |
+| --- | --- |
+| country_information.csv | Natural plots in draw order. coord groups identical coordinates. record_density marks the 452 local FOS inputs. EO_ZeroShot, Regional, TraitPrior, M2 and M4 give biomass predictions in Mg ha⁻¹. |
+| trajectory_keys.csv | Join on plotID to plantation_8yr_trajectories.csv. retained selects 708 of 712 labeled records from 715 trajectories. coord identifies 704 scored locations. velocity is mean annual embedding displacement. |
+| subtaskA_unit_loso_424.csv | One unit per model, cohort, donor mode, prior and regime. Bias is prediction minus reference. Mean bias is signed across assessment plots and draws. |
+| subtaskA_region_regime_424.csv | Plot-weighted error summaries for 409 configurations. Pool squared errors with eval_n_per_draw weights. |
+| subtaskA_indomalaya_gate_424.csv | 82 cross-unit configurations in four realms. strict_R_nt_decision uses the maximum stratum risk. decision allows the separate shrinkage sensitivity. WD_gap_available indicates whether a management comparison exists. |
+| campaign_contrasts.csv | USD per hectare for 72 scenarios. Positive gains indicate lower loss. M3 and ALS proxy columns compare 20 plots with zero. |
+| group_coverage.csv | Hit counts and percentages at nominal 90% by held-out group. |
+| isolated_domain_control.csv | Independent log-ridge comparator. Cyclic calibration domains, predictions, interval half-width and coverage per plot. |
+| v1_4_0_audit_addendum.json | Cohort definitions, signed scenario volumes, panel sensitivities and admission diagnostics. The row indices refer to CSV rows including the header. |
+
+The legacy benchmark names are mapped by their SHA-256 identifiers in benchmark_key_map.json. Dataset names now describe the tropical cohort. Project CSV columns carrying historical accounting labels refer to modeled standing-stock sensitivities wherever the source is a scenario. No registry decision is inferred.
