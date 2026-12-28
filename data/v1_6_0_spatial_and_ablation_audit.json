@@ -1,0 +1,92 @@
+{
+  "neon_spatial_overlap": {
+    "km": [
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "siteID": [
+      11,
+      17,
+      18,
+      24,
+      24
+    ],
+    "domainID": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "buffer_definition": "NEON folds with at least one training plot within each radius of any test plot. No model refitting.",
+  "exp1b_rmse_Mg_ha": {
+    "NDVI greenness": 147.50953566,
+    "Multi-band fit": 128.91211811,
+    "Embedding fit": 126.9617929,
+    "Factorized (plots)": 124.78677409,
+    "Distilled (24.8k)": 121.85975542,
+    "Distilled (+5%)": 117.20185666,
+    "True lidar + ρ*": 95.98294508
+  },
+  "exp1b_training_curves": {
+    "RidgeCV": [
+      63.70906319,
+      57.1846659,
+      58.82068673,
+      60.12653241,
+      60.12345691
+    ],
+    "LightGBM": [
+      59.33236515,
+      52.72498154,
+      52.25182624,
+      52.56985334,
+      53.01337331
+    ],
+    "PyTorch_ResMLP": [
+      67.88780374,
+      50.90455126,
+      49.93419468,
+      48.57924154,
+      50.05364736
+    ],
+    "SemiSup_Ensemble": [
+      55.06383723,
+      49.7397724,
+      49.43225316,
+      49.21220272,
+      49.9510458
+    ]
+  },
+  "exp1b_continental_hierarchy_rmse_Mg_ha": [
+    114.8766236770742,
+    116.46792618385945,
+    122.11064340147249,
+    133.42,
+    121.85975542,
+    117.20185666
+  ],
+  "exp1d_effective_density_variance_share_pct": {
+    "plot": [
+      67.371092029802,
+      72.59239035671949,
+      74.65056745111359
+    ],
+    "site": [
+      65.01609723134963,
+      85.49859561440373,
+      87.46066522279288
+    ]
+  },
+  "lidar_cells_by_realm": {
+    "NorthAmerica": 93568,
+    "Neotropics": 49389,
+    "Afrotropics": 44474,
+    "IndoMalaya_Asia": 35715,
+    "Oceania_Australasia": 16043
+  }
+}

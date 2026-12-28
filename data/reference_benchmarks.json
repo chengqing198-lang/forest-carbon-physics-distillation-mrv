@@ -539,6 +539,8 @@
     "transaction_mrv_costs_summary.csv": "7574ffb5a1d613389144a4462b59d8b175f63121078dac86b4097d1b62204c16",
     "tropical_k4_new_site_audit.csv": "c3d22ef61e0c4c08a9ca466148acdd28c3d24e3c3c86891b9f99479298786976",
     "tropical_predictions.csv": "60e03ffe7d79c6d2042587cbff313836859fe8839a69d686e07ffbcbed690687",
-    "v1_4_0_audit_addendum.json": "0b781197d2a88fb3ec75801417b87fed5ed4781b999f556854ddad1210a0ba68"
+    "v1_4_0_audit_addendum.json": "0b781197d2a88fb3ec75801417b87fed5ed4781b999f556854ddad1210a0ba68",
+    "case2_eudr_laselva_vm0047.json": "146efa06e6276fce93baa9ed67205e962896d96f9db4f070cbb425fac1c9304d",
+    "v1_6_0_spatial_and_ablation_audit.json": "1c9c607cb6d4ae44b241d08ddb1d3df710ab2080df9ca458167f04736f1bcdab"
   }
 }
