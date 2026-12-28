@@ -86,3 +86,8 @@ The code and tests use the MIT license. Author-created tables, figures and docum
 | v1_4_0_audit_addendum.json | Cohort definitions, signed scenario volumes, panel sensitivities and admission diagnostics. The row indices refer to CSV rows including the header. |
 
 The legacy benchmark names are mapped by their SHA-256 identifiers in benchmark_key_map.json. Dataset names now describe the tropical cohort. Project CSV columns carrying historical accounting labels refer to modeled standing-stock sensitivities wherever the source is a scenario. No registry decision is inferred.
+
+## Version 1.6.0 audit summaries
+
+- `data/case2_eudr_laselva_vm0047.json` gives the exact Xishuangbanna pair-level screening statistics by acquisition cutoff and the La Selva dynamic control-pool placebo and rubber-admixture results for Supplementary Note S18 and Tables S20–S21.
+- `data/v1_6_0_spatial_and_ablation_audit.json` gives NEON fold overlap at 50–250 km, the audited gain-source RMSE comparisons, and the plot- and site-level Shapley density shares for Figures 2 and S2.

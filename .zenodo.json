@@ -1,8 +1,8 @@
 {
   "title": "Forest carbon physics-factorized distillation and MRV Pareto frontier replication",
   "upload_type": "software",
-  "version": "1.4.0",
-  "publication_date": "2026-12-18",
+  "version": "1.6.0",
+  "publication_date": "2026-12-28",
   "creators": [
     {
       "name": "Wang, Chenchen",
@@ -10,7 +10,7 @@
       "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
     }
   ],
-  "description": "Forest carbon monitoring. Held-out biomass predictions, wood-density information comparisons, cross-unit calibration tests, standing-stock deduction sensitivities, landscape cost comparisons, 11 main figures, three supplementary figures and a graphical abstract. MIT software with derived data for offline verification.",
+  "description": "Paper 6 replication archive. Includes 11 main figures, four supplementary figures (S1–S4), and a graphical abstract. Derived inputs cover NEON spatial-overlap accounting, gain-source ablations and Shapley attribution, Xishuangbanna EUDR pair-level screening, and the La Selva VM0047 v1.1 dynamic control-pool stress test. MIT code and tests; CC-BY-4.0 original derived data and figures.",
   "access_right": "open",
   "license": "MIT",
   "related_identifiers": [
